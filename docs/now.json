@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-28_03_00PM: 64 player rows, 44 kept for Right now.",
- "report_file": "2026-11-28_03_00PM",
- "report_time_utc": "2026-11-28T20:00Z",
- "report_time_et": "2026-11-28 15:00",
- "rows": 44,
+ "detail": "Read 2026-11-28_03_45PM: 65 player rows, 45 kept for Right now.",
+ "report_file": "2026-11-28_03_45PM",
+ "report_time_utc": "2026-11-28T20:45Z",
+ "report_time_et": "2026-11-28 15:45",
+ "rows": 45,
  "teams_not_submitted": [
   "Heat",
   "Celtics",
