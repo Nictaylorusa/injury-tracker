@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-29_11_15AM: 97 player rows, 66 kept for Right now.",
- "report_file": "2026-11-29_11_15AM",
- "report_time_utc": "2026-11-29T16:15Z",
- "report_time_et": "2026-11-29 11:15",
+ "detail": "Read 2026-11-29_12_15PM: 97 player rows, 66 kept for Right now.",
+ "report_file": "2026-11-29_12_15PM",
+ "report_time_utc": "2026-11-29T17:15Z",
+ "report_time_et": "2026-11-29 12:15",
  "rows": 66,
  "teams_not_submitted": [
   "Magic",
