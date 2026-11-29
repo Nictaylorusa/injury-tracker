@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-29_12_15PM: 97 player rows, 66 kept for Right now.",
- "report_file": "2026-11-29_12_15PM",
- "report_time_utc": "2026-11-29T17:15Z",
- "report_time_et": "2026-11-29 12:15",
- "rows": 66,
+ "detail": "Read 2026-11-29_01_00PM: 104 player rows, 72 kept for Right now.",
+ "report_file": "2026-11-29_01_00PM",
+ "report_time_utc": "2026-11-29T18:00Z",
+ "report_time_et": "2026-11-29 13:00",
+ "rows": 72,
  "teams_not_submitted": [
-  "Magic",
   "Nuggets",
   "Pistons",
   "Wizards",
