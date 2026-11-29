@@ -1,40 +1,29 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-28_11_45PM: 157 player rows, 107 kept for Right now.",
- "report_file": "2026-11-28_11_45PM",
- "report_time_utc": "2026-11-29T04:45Z",
- "report_time_et": "2026-11-28 23:45",
- "rows": 107,
+ "detail": "Read 2026-11-29_12_45AM: 96 player rows, 66 kept for Right now.",
+ "report_file": "2026-11-29_12_45AM",
+ "report_time_utc": "2026-11-29T05:45Z",
+ "report_time_et": "2026-11-29 00:45",
+ "rows": 66,
  "teams_not_submitted": [
-  "Magic"
+  "Magic",
+  "Nuggets",
+  "Pistons",
+  "Wizards",
+  "Hornets",
+  "Lakers",
+  "Rockets",
+  "Thunder",
+  "Nets",
+  "Celtics",
+  "Mavericks",
+  "Spurs",
+  "Bucks",
+  "Pelicans",
+  "Kings"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-11-28",
-   "time": "05:00",
-   "matchup": "ORL@WAS"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "06:00",
-   "matchup": "BKN@CHA"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "08:00",
-   "matchup": "IND@CHI"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "08:00",
-   "matchup": "OKC@MIL"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "08:30",
-   "matchup": "PHI@HOU"
-  },
   {
    "date": "2026-11-29",
    "time": "03:30",
@@ -84,6 +73,41 @@
    "date": "2026-11-29",
    "time": "09:00",
    "matchup": "MIN@SAC"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "07:00",
+   "matchup": "DEN@DET"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "07:00",
+   "matchup": "WAS@CHA"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "07:30",
+   "matchup": "LAL@HOU"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "07:30",
+   "matchup": "OKC@BKN"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "08:00",
+   "matchup": "BOS@DAL"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "08:00",
+   "matchup": "SAS@MIL"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:00",
+   "matchup": "NOP@SAC"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
