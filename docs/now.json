@@ -1,19 +1,12 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-28_07_00PM: 122 player rows, 82 kept for Right now.",
- "report_file": "2026-11-28_07_00PM",
- "report_time_utc": "2026-11-29T00:00Z",
- "report_time_et": "2026-11-28 19:00",
- "rows": 82,
+ "detail": "Read 2026-11-28_08_15PM: 157 player rows, 107 kept for Right now.",
+ "report_file": "2026-11-28_08_15PM",
+ "report_time_utc": "2026-11-29T01:15Z",
+ "report_time_et": "2026-11-28 20:15",
+ "rows": 107,
  "teams_not_submitted": [
-  "Suns",
-  "Pelicans",
-  "Blazers",
-  "Magic",
-  "Clippers",
-  "Warriors",
-  "Timberwolves",
-  "Kings"
+  "Magic"
  ],
  "parser": 2,
  "games": [
