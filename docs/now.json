@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-29_01_00PM: 104 player rows, 72 kept for Right now.",
- "report_file": "2026-11-29_01_00PM",
- "report_time_utc": "2026-11-29T18:00Z",
- "report_time_et": "2026-11-29 13:00",
+ "detail": "Read 2026-11-29_02_00PM: 104 player rows, 72 kept for Right now.",
+ "report_file": "2026-11-29_02_00PM",
+ "report_time_utc": "2026-11-29T19:00Z",
+ "report_time_et": "2026-11-29 14:00",
  "rows": 72,
  "teams_not_submitted": [
   "Nuggets",
