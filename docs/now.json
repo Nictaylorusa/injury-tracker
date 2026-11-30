@@ -1,13 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-30_12_00PM: 29 player rows, 22 kept for Right now.",
- "report_file": "2026-11-30_12_00PM",
- "report_time_utc": "2026-11-30T17:00Z",
- "report_time_et": "2026-11-30 12:00",
- "rows": 22,
+ "detail": "Read 2026-11-30_01_15PM: 42 player rows, 34 kept for Right now.",
+ "report_file": "2026-11-30_01_15PM",
+ "report_time_utc": "2026-11-30T18:15Z",
+ "report_time_et": "2026-11-30 13:15",
+ "rows": 34,
  "teams_not_submitted": [
-  "Nuggets",
-  "Pistons",
   "Lakers",
   "Celtics",
   "Spurs",
