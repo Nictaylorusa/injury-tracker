@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-29_10_45PM: 140 player rows, 95 kept for Right now.",
- "report_file": "2026-11-29_10_45PM",
- "report_time_utc": "2026-11-30T03:45Z",
- "report_time_et": "2026-11-29 22:45",
- "rows": 95,
+ "detail": "Read 2026-11-30_12_15AM: 29 player rows, 22 kept for Right now.",
+ "report_file": "2026-11-30_12_15AM",
+ "report_time_utc": "2026-11-30T05:15Z",
+ "report_time_et": "2026-11-30 00:15",
+ "rows": 22,
  "teams_not_submitted": [
   "Nuggets",
   "Pistons",
@@ -12,60 +12,26 @@
   "Celtics",
   "Spurs",
   "Pelicans",
-  "Kings"
+  "Kings",
+  "Pacers",
+  "Cavaliers",
+  "Grizzlies",
+  "76ers",
+  "Hawks",
+  "Heat",
+  "Knicks",
+  "Bulls",
+  "Raptors",
+  "Rockets",
+  "Clippers",
+  "Suns",
+  "Jazz",
+  "Warriors",
+  "Timberwolves",
+  "Blazers"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-11-29",
-   "time": "03:30",
-   "matchup": "MIA@CLE"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "04:00",
-   "matchup": "BOS@SAS"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "04:00",
-   "matchup": "LAL@MEM"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "05:00",
-   "matchup": "PHX@UTA"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "06:00",
-   "matchup": "ATL@NYK"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "06:00",
-   "matchup": "DEN@TOR"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "06:00",
-   "matchup": "NOP@POR"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "06:00",
-   "matchup": "ORL@DET"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "08:30",
-   "matchup": "LAC@GSW"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "09:00",
-   "matchup": "MIN@SAC"
-  },
   {
    "date": "2026-11-30",
    "time": "07:00",
@@ -100,6 +66,46 @@
    "date": "2026-11-30",
    "time": "10:00",
    "matchup": "NOP@SAC"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:00",
+   "matchup": "IND@CLE"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:00",
+   "matchup": "MEM@PHI"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:30",
+   "matchup": "ATL@MIA"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:00",
+   "matchup": "NYK@CHI"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:30",
+   "matchup": "TOR@HOU"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:00",
+   "matchup": "LAC@PHX"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00",
+   "matchup": "UTA@GSW"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:00",
+   "matchup": "MIN@POR"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
