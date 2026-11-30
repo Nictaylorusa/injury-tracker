@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-30_02_30PM: 59 player rows, 44 kept for Right now.",
- "report_file": "2026-11-30_02_30PM",
- "report_time_utc": "2026-11-30T19:30Z",
- "report_time_et": "2026-11-30 14:30",
- "rows": 44,
+ "detail": "Read 2026-11-30_03_15PM: 67 player rows, 49 kept for Right now.",
+ "report_file": "2026-11-30_03_15PM",
+ "report_time_utc": "2026-11-30T20:15Z",
+ "report_time_et": "2026-11-30 15:15",
+ "rows": 49,
  "teams_not_submitted": [
-  "Pelicans",
   "Kings",
   "Pacers",
   "Cavaliers",
