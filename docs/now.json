@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-01_04_45AM: 78 player rows, 61 kept for Right now.",
- "report_file": "2026-12-01_04_45AM",
- "report_time_utc": "2026-12-01T09:45Z",
- "report_time_et": "2026-12-01 04:45",
+ "detail": "Read 2026-12-01_07_00AM: 78 player rows, 61 kept for Right now.",
+ "report_file": "2026-12-01_07_00AM",
+ "report_time_utc": "2026-12-01T12:00Z",
+ "report_time_et": "2026-12-01 07:00",
  "rows": 61,
  "teams_not_submitted": [
   "Rockets",
