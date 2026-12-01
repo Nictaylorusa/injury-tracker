@@ -1,13 +1,12 @@
 {
  "status": "ok",
- "detail": "Read 2026-11-30_07_30PM: 143 player rows, 108 kept for Right now.",
- "report_file": "2026-11-30_07_30PM",
- "report_time_utc": "2026-12-01T00:30Z",
- "report_time_et": "2026-11-30 19:30",
- "rows": 108,
+ "detail": "Read 2026-11-30_09_45PM: 150 player rows, 112 kept for Right now.",
+ "report_file": "2026-11-30_09_45PM",
+ "report_time_utc": "2026-12-01T02:45Z",
+ "report_time_et": "2026-11-30 21:45",
+ "rows": 112,
  "teams_not_submitted": [
-  "Rockets",
-  "Jazz"
+  "Rockets"
  ],
  "parser": 2,
  "games": [
