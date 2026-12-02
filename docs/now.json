@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-01_11_30PM: 151 player rows, 106 kept for Right now.",
- "report_file": "2026-12-01_11_30PM",
- "report_time_utc": "2026-12-02T04:30Z",
- "report_time_et": "2026-12-01 23:30",
- "rows": 106,
+ "detail": "Read 2026-12-02_01_45AM: 64 player rows, 42 kept for Right now.",
+ "report_file": "2026-12-02_01_45AM",
+ "report_time_utc": "2026-12-02T06:45Z",
+ "report_time_et": "2026-12-02 01:45",
+ "rows": 42,
  "teams_not_submitted": [
   "76ers",
   "Grizzlies",
@@ -14,50 +14,16 @@
   "Raptors",
   "Suns",
   "Timberwolves",
-  "Clippers"
+  "Clippers",
+  "Wizards",
+  "Heat",
+  "Cavaliers",
+  "Bulls",
+  "Jazz",
+  "Blazers"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-01",
-   "time": "07:00",
-   "matchup": "IND@CLE"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "07:00",
-   "matchup": "MEM@PHI"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "07:30",
-   "matchup": "ATL@MIA"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:00",
-   "matchup": "NYK@CHI"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:30",
-   "matchup": "TOR@HOU"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "09:00",
-   "matchup": "LAC@PHX"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "matchup": "UTA@GSW"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:00",
-   "matchup": "MIN@POR"
-  },
   {
    "date": "2026-12-02",
    "time": "07:00",
@@ -112,6 +78,21 @@
    "date": "2026-12-02",
    "time": "10:30",
    "matchup": "MIN@LAC"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "07:30",
+   "matchup": "WAS@MIA"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:00",
+   "matchup": "CLE@CHI"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "matchup": "UTA@POR"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
