@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-01_07_00PM: 143 player rows, 104 kept for Right now.",
- "report_file": "2026-12-01_07_00PM",
- "report_time_utc": "2026-12-02T00:00Z",
- "report_time_et": "2026-12-01 19:00",
- "rows": 104,
+ "detail": "Read 2026-12-01_09_15PM: 151 player rows, 106 kept for Right now.",
+ "report_file": "2026-12-01_09_15PM",
+ "report_time_utc": "2026-12-02T02:15Z",
+ "report_time_et": "2026-12-01 21:15",
+ "rows": 106,
  "teams_not_submitted": [
   "76ers",
   "Grizzlies",
@@ -12,7 +12,6 @@
   "Hawks",
   "Knicks",
   "Raptors",
-  "Kings",
   "Suns",
   "Timberwolves",
   "Clippers"
