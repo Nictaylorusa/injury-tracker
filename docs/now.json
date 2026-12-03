@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-02_05_00PM: 120 player rows, 90 kept for Right now.",
- "report_file": "2026-12-02_05_00PM",
- "report_time_utc": "2026-12-02T22:00Z",
- "report_time_et": "2026-12-02 17:00",
- "rows": 90,
+ "detail": "Read 2026-12-02_07_00PM: 126 player rows, 93 kept for Right now.",
+ "report_file": "2026-12-02_07_00PM",
+ "report_time_utc": "2026-12-03T00:00Z",
+ "report_time_et": "2026-12-02 19:00",
+ "rows": 93,
  "teams_not_submitted": [
-  "Cavaliers",
   "Jazz",
   "Blazers"
  ],
