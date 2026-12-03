@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-03_10_00AM: 31 player rows, 21 kept for Right now.",
- "report_file": "2026-12-03_10_00AM",
- "report_time_utc": "2026-12-03T15:00Z",
- "report_time_et": "2026-12-03 10:00",
+ "detail": "Read 2026-12-03_12_00PM: 31 player rows, 21 kept for Right now.",
+ "report_file": "2026-12-03_12_00PM",
+ "report_time_utc": "2026-12-03T17:00Z",
+ "report_time_et": "2026-12-03 12:00",
  "rows": 21,
  "teams_not_submitted": [
   "76ers",
