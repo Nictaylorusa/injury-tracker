@@ -1,21 +1,34 @@
 Team,Player,Status,Category,Injury,Game_Date,Matchup,Report_Time,Game_Time
-Blazers,Chris Youngblood,Available,Injury,Right Heel Contusion / Bone Bruise,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Blazers,Damian Lillard,Out,Injury,Right Calf Injury Management,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Blazers,Hansen Yang,Out,Injury,Left Ankle Sprain,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Blazers,Robert Williams III,Out,Injury,Gastrointestinal Illness,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Blazers,Shaedon Sharpe,Out,Injury,Right Meniscus Surgery,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Blazers,Vit Krejci,Out,Injury,Left Ankle Fracture,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-03,CLE@CHI,2026-12-03 16:15,08:00
-Bulls,Norman Powell,Out,Injury,Right Hamstring Strain,2026-12-03,CLE@CHI,2026-12-03 16:15,08:00
-Cavaliers,Evan Mobley,Out,Injury,Left Great Toe Sprain,2026-12-03,CLE@CHI,2026-12-03 16:15,08:00
-Cavaliers,James Harden,Questionable,Illness,Illness,2026-12-03,CLE@CHI,2026-12-03 16:15,08:00
-Cavaliers,Nae'Qwan Tomlin,Out,Injury,Low Back Stress Reaction,2026-12-03,CLE@CHI,2026-12-03 16:15,08:00
-Heat,Giannis Antetokounmpo,Available,Injury,Left Posterior Tibialis Tightness,2026-12-03,WAS@MIA,2026-12-03 16:15,07:30
-Heat,Pelle Larsson,Available,Injury,Left Hip Inflammation,2026-12-03,WAS@MIA,2026-12-03 16:15,07:30
-Jazz,Jaren Jackson Jr.,Out,Injury,Right MCL Tear,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Jazz,Josh Green,Out,Injury,Right Ankle Sprain,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Jazz,Lauri Markkanen,Out,Injury,Right Hand Fracture,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Jazz,Svi Mykhailiuk,Out,Injury,Left Calf Strain,2026-12-03,UTA@POR,2026-12-03 16:15,10:00
-Wizards,Jamir Watkins,Out,Injury,Left ACL Repair / Surgery,2026-12-03,WAS@MIA,2026-12-03 16:15,07:30
-Wizards,Justin Champagnie,Out,Injury,Right Foot Surgery,2026-12-03,WAS@MIA,2026-12-03 16:15,07:30
-Wizards,Tristan Vukcevic,Out,Injury,Left Hip Impingement,2026-12-03,WAS@MIA,2026-12-03 16:15,07:30
+76ers,Ariel Hukporti,Out,Injury,Right Achilles Tendon Rupture / Tear,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+76ers,Dean Wade,Out,Injury,Left Hamstring Injury Management,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+76ers,Jaylen Brown,Out,Injury,Left Hamstring Injury Management,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+Blazers,Chris Youngblood,Available,Injury,Right Heel Contusion / Bone Bruise,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Blazers,Damian Lillard,Out,Injury,Right Calf Injury Management,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Blazers,Hansen Yang,Out,Injury,Left Ankle Sprain,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Blazers,Robert Williams III,Out,Injury,Gastrointestinal Illness,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Blazers,Shaedon Sharpe,Out,Injury,Right Meniscus Surgery,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Blazers,Vit Krejci,Out,Injury,Left Ankle Fracture,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-03,CLE@CHI,2026-12-03 18:00,08:00
+Bulls,Norman Powell,Out,Injury,Right Hamstring Strain,2026-12-03,CLE@CHI,2026-12-03 18:00,08:00
+Cavaliers,Evan Mobley,Out,Injury,Left Great Toe Sprain,2026-12-03,CLE@CHI,2026-12-03 18:00,08:00
+Cavaliers,James Harden,Questionable,Illness,Illness,2026-12-03,CLE@CHI,2026-12-03 18:00,08:00
+Cavaliers,Nae'Qwan Tomlin,Out,Injury,Low Back Stress Reaction,2026-12-03,CLE@CHI,2026-12-03 18:00,08:00
+Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-04,PHI@ATL,2026-12-03 18:00,07:00
+Heat,Giannis Antetokounmpo,Available,Injury,Left Posterior Tibialis Tightness,2026-12-03,WAS@MIA,2026-12-03 18:00,07:30
+Heat,Pelle Larsson,Available,Injury,Left Hip Inflammation,2026-12-03,WAS@MIA,2026-12-03 18:00,07:30
+Jazz,Jaren Jackson Jr.,Out,Injury,Right MCL Tear,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Jazz,Josh Green,Out,Injury,Right Ankle Sprain,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Jazz,Lauri Markkanen,Out,Injury,Right Hand Fracture,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Jazz,Svi Mykhailiuk,Out,Injury,Left Calf Strain,2026-12-03,UTA@POR,2026-12-03 18:00,10:00
+Mavericks,Caleb Martin,Doubtful,Injury,Left Ankle Sprain,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Mavericks,Dereck Lively II,Out,Injury,Right Foot Surgery,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Mavericks,Marcus Sasser,Doubtful,Injury,Left Tibialis Posterior Tendinopathy,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Mavericks,Sergio de Larrea,Out,Injury,Right Knee Sprain,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Mavericks,Tarik Biberovic,Out,Injury,Right Heel Bursitis,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Mavericks,Tobi Lawal,Questionable,Injury,Right Groin Strain,2026-12-04,SAS@DAL,2026-12-03 18:00,09:30
+Wizards,Jamir Watkins,Out,Injury,Left ACL Repair / Surgery,2026-12-03,WAS@MIA,2026-12-03 18:00,07:30
+Wizards,Justin Champagnie,Out,Injury,Right Foot Surgery,2026-12-03,WAS@MIA,2026-12-03 18:00,07:30
+Wizards,Tristan Vukcevic,Out,Injury,Left Hip Impingement,2026-12-03,WAS@MIA,2026-12-03 18:00,07:30
