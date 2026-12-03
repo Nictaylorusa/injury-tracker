@@ -1,68 +1,18 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-02_11_45PM: 140 player rows, 103 kept for Right now.",
- "report_file": "2026-12-02_11_45PM",
- "report_time_utc": "2026-12-03T04:45Z",
- "report_time_et": "2026-12-02 23:45",
- "rows": 103,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-03_02_15AM: 31 player rows, 21 kept for Right now.",
+ "report_file": "2026-12-03_02_15AM",
+ "report_time_utc": "2026-12-03T07:15Z",
+ "report_time_et": "2026-12-03 02:15",
+ "rows": 21,
+ "teams_not_submitted": [
+  "76ers",
+  "Hawks",
+  "Spurs",
+  "Mavericks"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-02",
-   "time": "07:00",
-   "matchup": "DEN@PHI"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "07:00",
-   "matchup": "MEM@DET"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "07:30",
-   "matchup": "CHA@BOS"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "BKN@OKC"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "IND@ATL"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "LAL@NOP"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "NYK@MIL"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "ORL@DAL"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "matchup": "TOR@SAS"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:00",
-   "matchup": "SAC@PHX"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "matchup": "MIN@LAC"
-  },
   {
    "date": "2026-12-03",
    "time": "07:30",
@@ -77,6 +27,16 @@
    "date": "2026-12-03",
    "time": "10:00",
    "matchup": "UTA@POR"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "07:00",
+   "matchup": "PHI@ATL"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:30",
+   "matchup": "SAS@DAL"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
