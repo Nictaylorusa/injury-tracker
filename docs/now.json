@@ -1,28 +1,18 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-03_11_45PM: 48 player rows, 35 kept for Right now.",
- "report_file": "2026-12-03_11_45PM",
- "report_time_utc": "2026-12-04T04:45Z",
- "report_time_et": "2026-12-03 23:45",
- "rows": 35,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-04_12_45AM: 17 player rows, 15 kept for Right now.",
+ "report_file": "2026-12-04_12_45AM",
+ "report_time_utc": "2026-12-04T05:45Z",
+ "report_time_et": "2026-12-04 00:45",
+ "rows": 15,
+ "teams_not_submitted": [
+  "Celtics",
+  "Pistons",
+  "Grizzlies",
+  "Blazers"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-03",
-   "time": "07:30",
-   "matchup": "WAS@MIA"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "08:00",
-   "matchup": "CLE@CHI"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "matchup": "UTA@POR"
-  },
   {
    "date": "2026-12-04",
    "time": "07:00",
@@ -32,6 +22,16 @@
    "date": "2026-12-04",
    "time": "09:30",
    "matchup": "SAS@DAL"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "07:30",
+   "matchup": "BOS@DET"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "10:00",
+   "matchup": "MEM@POR"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
