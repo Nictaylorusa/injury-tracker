@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-04_04_30PM: 17 player rows, 15 kept for Right now.",
- "report_file": "2026-12-04_04_30PM",
- "report_time_utc": "2026-12-04T21:30Z",
- "report_time_et": "2026-12-04 16:30",
- "rows": 15,
+ "detail": "Read 2026-12-04_05_30PM: 23 player rows, 19 kept for Right now.",
+ "report_file": "2026-12-04_05_30PM",
+ "report_time_utc": "2026-12-04T22:30Z",
+ "report_time_et": "2026-12-04 17:30",
+ "rows": 19,
  "teams_not_submitted": [
-  "Pistons",
   "Grizzlies",
   "Blazers"
  ],
