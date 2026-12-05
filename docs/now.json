@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-05_08_45AM: 18 player rows, 15 kept for Right now.",
- "report_file": "2026-12-05_08_45AM",
- "report_time_utc": "2026-12-05T13:45Z",
- "report_time_et": "2026-12-05 08:45",
+ "detail": "Read 2026-12-05_09_45AM: 18 player rows, 15 kept for Right now.",
+ "report_file": "2026-12-05_09_45AM",
+ "report_time_utc": "2026-12-05T14:45Z",
+ "report_time_et": "2026-12-05 09:45",
  "rows": 15,
  "teams_not_submitted": [
   "Suns",
