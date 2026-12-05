@@ -1,23 +1,28 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-04_11_30PM: 35 player rows, 30 kept for Right now.",
- "report_file": "2026-12-04_11_30PM",
- "report_time_utc": "2026-12-05T04:30Z",
- "report_time_et": "2026-12-04 23:30",
- "rows": 30,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-05_12_30AM: 18 player rows, 15 kept for Right now.",
+ "report_file": "2026-12-05_12_30AM",
+ "report_time_utc": "2026-12-05T05:30Z",
+ "report_time_et": "2026-12-05 00:30",
+ "rows": 15,
+ "teams_not_submitted": [
+  "Suns",
+  "Rockets",
+  "Bucks",
+  "Jazz",
+  "Magic",
+  "Cavaliers",
+  "Wizards",
+  "Knicks",
+  "Clippers",
+  "Timberwolves",
+  "Lakers",
+  "Thunder",
+  "Kings",
+  "Nuggets"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-04",
-   "time": "07:00",
-   "matchup": "PHI@ATL"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "09:30",
-   "matchup": "SAS@DAL"
-  },
   {
    "date": "2026-12-05",
    "time": "07:30",
@@ -27,6 +32,41 @@
    "date": "2026-12-05",
    "time": "10:00",
    "matchup": "MEM@POR"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "03:30",
+   "matchup": "PHX@HOU"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "05:00",
+   "matchup": "MIL@UTA"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:00",
+   "matchup": "ORL@CLE"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:00",
+   "matchup": "WAS@NYK"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "07:00",
+   "matchup": "LAC@MIN"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "07:00",
+   "matchup": "LAL@OKC"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "09:00",
+   "matchup": "SAC@DEN"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
