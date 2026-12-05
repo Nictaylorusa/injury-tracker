@@ -1,15 +1,12 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-05_06_00PM: 60 player rows, 44 kept for Right now.",
- "report_file": "2026-12-05_06_00PM",
- "report_time_utc": "2026-12-05T23:00Z",
- "report_time_et": "2026-12-05 18:00",
- "rows": 44,
+ "detail": "Read 2026-12-05_06_45PM: 72 player rows, 50 kept for Right now.",
+ "report_file": "2026-12-05_06_45PM",
+ "report_time_utc": "2026-12-05T23:45Z",
+ "report_time_et": "2026-12-05 18:45",
+ "rows": 50,
  "teams_not_submitted": [
-  "Suns",
-  "Bucks",
   "Jazz",
-  "Kings",
   "Nuggets"
  ],
  "parser": 2,
