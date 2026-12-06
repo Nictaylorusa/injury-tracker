@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-06_12_15AM: 65 player rows, 40 kept for Right now.",
- "report_file": "2026-12-06_12_15AM",
- "report_time_utc": "2026-12-06T05:15Z",
- "report_time_et": "2026-12-06 00:15",
+ "detail": "Read 2026-12-06_01_15AM: 65 player rows, 40 kept for Right now.",
+ "report_file": "2026-12-06_01_15AM",
+ "report_time_utc": "2026-12-06T06:15Z",
+ "report_time_et": "2026-12-06 01:15",
  "rows": 40,
  "teams_not_submitted": [
   "Heat",
