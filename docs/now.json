@@ -1,17 +1,16 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-06_01_00PM: 68 player rows, 42 kept for Right now.",
- "report_file": "2026-12-06_01_00PM",
- "report_time_utc": "2026-12-06T18:00Z",
- "report_time_et": "2026-12-06 13:00",
- "rows": 42,
+ "detail": "Read 2026-12-06_02_00PM: 72 player rows, 44 kept for Right now.",
+ "report_file": "2026-12-06_02_00PM",
+ "report_time_utc": "2026-12-06T19:00Z",
+ "report_time_et": "2026-12-06 14:00",
+ "rows": 44,
  "teams_not_submitted": [
   "Heat",
   "Pacers",
   "Hornets",
   "Raptors",
   "Nets",
-  "Bulls",
   "Warriors",
   "Pelicans"
  ],
