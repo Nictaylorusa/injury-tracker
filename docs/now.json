@@ -1,48 +1,18 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-06_11_00PM: 109 player rows, 63 kept for Right now.",
- "report_file": "2026-12-06_11_00PM",
- "report_time_utc": "2026-12-07T04:00Z",
- "report_time_et": "2026-12-06 23:00",
- "rows": 63,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-07_12_15AM: 39 player rows, 21 kept for Right now.",
+ "report_file": "2026-12-07_12_15AM",
+ "report_time_utc": "2026-12-07T05:15Z",
+ "report_time_et": "2026-12-07 00:15",
+ "rows": 21,
+ "teams_not_submitted": [
+  "Celtics",
+  "Hawks",
+  "Spurs",
+  "Grizzlies"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-06",
-   "time": "03:30",
-   "matchup": "PHX@HOU"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "05:00",
-   "matchup": "MIL@UTA"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:00",
-   "matchup": "ORL@CLE"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:00",
-   "matchup": "WAS@NYK"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "07:00",
-   "matchup": "LAC@MIN"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "07:00",
-   "matchup": "LAL@OKC"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "09:00",
-   "matchup": "SAC@DEN"
-  },
   {
    "date": "2026-12-07",
    "time": "07:00",
@@ -62,6 +32,16 @@
    "date": "2026-12-07",
    "time": "08:00",
    "matchup": "GSW@NOP"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "07:00",
+   "matchup": "BOS@ATL"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:30",
+   "matchup": "SAS@MEM"
   }
  ],
  "report_file_seen": "2026-11-26_02_45PM"
