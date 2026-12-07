@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-07_12_15AM: 39 player rows, 21 kept for Right now.",
- "report_file": "2026-12-07_12_15AM",
- "report_time_utc": "2026-12-07T05:15Z",
- "report_time_et": "2026-12-07 00:15",
+ "detail": "Read 2026-12-07_01_45AM: 39 player rows, 21 kept for Right now.",
+ "report_file": "2026-12-07_01_45AM",
+ "report_time_utc": "2026-12-07T06:45Z",
+ "report_time_et": "2026-12-07 01:45",
  "rows": 21,
  "teams_not_submitted": [
   "Celtics",
