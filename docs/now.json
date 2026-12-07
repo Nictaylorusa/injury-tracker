@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-07_03_45PM: 40 player rows, 21 kept for Right now.",
- "report_file": "2026-12-07_03_45PM",
- "report_time_utc": "2026-12-07T20:45Z",
- "report_time_et": "2026-12-07 15:45",
+ "detail": "Read 2026-12-07_04_45PM: 40 player rows, 21 kept for Right now.",
+ "report_file": "2026-12-07_04_45PM",
+ "report_time_utc": "2026-12-07T21:45Z",
+ "report_time_et": "2026-12-07 16:45",
  "rows": 21,
  "teams_not_submitted": [
-  "Celtics",
   "Hawks",
   "Spurs",
   "Grizzlies"
