@@ -1,27 +1,37 @@
 Team,Player,Status,Category,Injury,Game_Date,Matchup,Report_Time,Game_Time
-Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-07,BKN@CHI,2026-12-07 17:45,08:00
-Bulls,Norman Powell,Out,Injury,Right Hamstring Strain,2026-12-07,BKN@CHI,2026-12-07 17:45,08:00
-Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-08,BOS@ATL,2026-12-07 17:45,07:00
-Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-08,BOS@ATL,2026-12-07 17:45,07:00
-Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-08,BOS@ATL,2026-12-07 17:45,07:00
-Hawks,Luguentz Dort,Out,Injury,Left Shoulder AC Joint Sprain,2026-12-08,BOS@ATL,2026-12-07 17:45,07:00
-Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-08,BOS@ATL,2026-12-07 17:45,07:00
-Heat,Giannis Antetokounmpo,Doubtful,Injury,Left Toe Soreness,2026-12-07,MIA@IND,2026-12-07 17:45,07:00
-Heat,Pelle Larsson,Available,Injury,Right Ankle Sprain,2026-12-07,MIA@IND,2026-12-07 17:45,07:00
-Hornets,Coby White,Questionable,Injury,Low Back Soreness,2026-12-07,CHA@TOR,2026-12-07 17:45,07:30
-Hornets,Kon Knueppel,Out,Injury,Left Hamstring Strain,2026-12-07,CHA@TOR,2026-12-07 17:45,07:30
-Nets,Egor Demin,Available,Injury,Back Stiffness,2026-12-07,BKN@CHI,2026-12-07 17:45,08:00
-Nets,Moritz Wagner,Out,Injury,Left Knee Injury Management,2026-12-07,BKN@CHI,2026-12-07 17:45,08:00
-Nets,Nolan Traore,Out,Injury,Right Hamstring Strain,2026-12-07,BKN@CHI,2026-12-07 17:45,08:00
-Pacers,Ben Sheppard,Out,Injury,Left Meniscus Surgery,2026-12-07,MIA@IND,2026-12-07 17:45,07:00
-Pacers,Johnny Furphy,Out,Reconditioning,Return to competition reconditioning,2026-12-07,MIA@IND,2026-12-07 17:45,07:00
-Pacers,Quenton Jackson,Out,Injury,Left 5th Metatarsal Fracture (Jones Fracture),2026-12-07,MIA@IND,2026-12-07 17:45,07:00
-Pelicans,Bennedict Mathurin,Out,Injury,Left Plantar Fasciitis,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
-Pelicans,Karlo Matkovic,Out,Injury,Left Achilles Soreness,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
-Raptors,Kawhi Leonard,Out,Injury,Left Knee Injury Management,2026-12-07,CHA@TOR,2026-12-07 17:45,07:30
-Raptors,RJ Barrett,Doubtful,Reconditioning,Return to competition reconditioning,2026-12-07,CHA@TOR,2026-12-07 17:45,07:30
-Raptors,Trayce Jackson-Davis,Out,Injury,Left Ankle Sprain,2026-12-07,CHA@TOR,2026-12-07 17:45,07:30
-Warriors,Gary Payton II,Out,Injury,Left Knee Effusion / Swelling,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
-Warriors,Jimmy Butler III,Out,Injury,Right ACL Repair / Surgery,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
-Warriors,Moses Moody,Out,Injury,Left Patellar Tendon Repair / Surgery,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
-Warriors,Stephen Curry,Questionable,Injury,Right Oblique Tear,2026-12-07,GSW@NOP,2026-12-07 17:45,08:00
+Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Bulls,Josh Giddey,Doubtful,Injury,Right Hamstring Tightness / Soreness,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Bulls,Norman Powell,Out,Injury,Right Hamstring Strain,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Grizzlies,Cameron Boozer,Out,Injury,Right Medial Ankle,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,Cedric Coward,Questionable,Injury,Right Calf Soreness,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,GG Jackson,Out,Injury,Left 5th Metatarsal Fracture,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,Jerami Grant,Questionable,Injury,Left Calf Strain,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,Richie Saunders,Out,Injury,Right Knee Surgery,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,Scotty Pippen Jr.,Questionable,Injury,Lumbar Disc Herniation,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Grizzlies,Ty Jerome,Questionable,Injury,Right Hamstring Soreness,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-08,BOS@ATL,2026-12-07 18:45,07:00
+Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-08,BOS@ATL,2026-12-07 18:45,07:00
+Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-08,BOS@ATL,2026-12-07 18:45,07:00
+Hawks,Luguentz Dort,Out,Injury,Left Shoulder AC Joint Sprain,2026-12-08,BOS@ATL,2026-12-07 18:45,07:00
+Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-08,BOS@ATL,2026-12-07 18:45,07:00
+Heat,Giannis Antetokounmpo,Out,Injury,Left Toe Soreness,2026-12-07,MIA@IND,2026-12-07 18:45,07:00
+Heat,Pelle Larsson,Available,Injury,Right Ankle Sprain,2026-12-07,MIA@IND,2026-12-07 18:45,07:00
+Hornets,Coby White,Available,Injury,Low Back Soreness,2026-12-07,CHA@TOR,2026-12-07 18:45,07:30
+Hornets,Kon Knueppel,Out,Injury,Left Hamstring Strain,2026-12-07,CHA@TOR,2026-12-07 18:45,07:30
+Nets,Egor Demin,Available,Injury,Back Stiffness,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Nets,Moritz Wagner,Out,Injury,Left Knee Injury Management,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Nets,Nolan Traore,Out,Injury,Right Hamstring Strain,2026-12-07,BKN@CHI,2026-12-07 18:45,08:00
+Pacers,Ben Sheppard,Out,Injury,Left Meniscus Surgery,2026-12-07,MIA@IND,2026-12-07 18:45,07:00
+Pacers,Johnny Furphy,Out,Reconditioning,Return to competition reconditioning,2026-12-07,MIA@IND,2026-12-07 18:45,07:00
+Pacers,Quenton Jackson,Out,Injury,Left 5th Metatarsal Fracture (Jones Fracture),2026-12-07,MIA@IND,2026-12-07 18:45,07:00
+Pelicans,Bennedict Mathurin,Out,Injury,Left Plantar Fasciitis,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
+Pelicans,Karlo Matkovic,Out,Injury,Left Achilles Soreness,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
+Raptors,Kawhi Leonard,Out,Injury,Left Knee Injury Management,2026-12-07,CHA@TOR,2026-12-07 18:45,07:30
+Raptors,RJ Barrett,Out,Reconditioning,Return to competition reconditioning,2026-12-07,CHA@TOR,2026-12-07 18:45,07:30
+Raptors,Trayce Jackson-Davis,Out,Injury,Left Ankle Sprain,2026-12-07,CHA@TOR,2026-12-07 18:45,07:30
+Spurs,Jayden Quaintance,Out,Injury,Right Knee Surgery,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Spurs,Tobias Harris,Out,Injury,Left Calf Strain,2026-12-08,SAS@MEM,2026-12-07 18:45,09:30
+Warriors,Gary Payton II,Out,Injury,Left Knee Effusion / Swelling,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
+Warriors,Jimmy Butler III,Out,Injury,Right ACL Repair / Surgery,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
+Warriors,Moses Moody,Out,Injury,Left Patellar Tendon Repair / Surgery,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
+Warriors,Stephen Curry,Questionable,Injury,Right Oblique Tear,2026-12-07,GSW@NOP,2026-12-07 18:45,08:00
