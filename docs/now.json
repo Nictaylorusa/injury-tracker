@@ -1,33 +1,13 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-07_11_45PM: 56 player rows, 36 kept for Right now.",
- "report_file": "2026-12-07_11_45PM",
- "report_time_utc": "2026-12-08T04:45Z",
- "report_time_et": "2026-12-07 23:45",
- "rows": 36,
+ "detail": "Read 2026-12-08_12_45AM: 15 player rows, 14 kept for Right now.",
+ "report_file": "2026-12-08_12_45AM",
+ "report_time_utc": "2026-12-08T05:45Z",
+ "report_time_et": "2026-12-08 00:45",
+ "rows": 14,
  "teams_not_submitted": [],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-07",
-   "time": "07:00",
-   "matchup": "MIA@IND"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "07:30",
-   "matchup": "CHA@TOR"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "08:00",
-   "matchup": "BKN@CHI"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "08:00",
-   "matchup": "GSW@NOP"
-  },
   {
    "date": "2026-12-08",
    "time": "07:00",
