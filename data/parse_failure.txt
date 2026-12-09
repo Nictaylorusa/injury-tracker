@@ -1,31 +1,32 @@
-2026-11-26_02_45PM
-Injury | Report: | 11/26/26 | 02:45 | PM
+2026-12-09_12_15AM
+Injury | Report: | 12/09/26 | 12:15 | AM
 Game | Date | Game | Time | Matchup | Team | Player | Name | Current | Status | Reason
-11/27/2026 | 07:00 | (ET) | MIA@NYK | Miami | Heat | NOT | YET | SUBMITTED
-New | York | Knicks | NOT | YET | SUBMITTED
-07:30 | (ET) | BKN@TOR | Brooklyn | Nets | NOT | YET | SUBMITTED
-Toronto | Raptors | NOT | YET | SUBMITTED
-MIL@DET | Milwaukee | Bucks | NOT | YET | SUBMITTED
-Detroit | Pistons | NOT | YET | SUBMITTED
-PHI@IND | Philadelphia | 76ers | NOT | YET | SUBMITTED
-Indiana | Pacers | NOT | YET | SUBMITTED
-08:00 | (ET) | ATL@BOS | Atlanta | Hawks | NOT | YET | SUBMITTED
-Boston | Celtics | Carter, | Devin | Out | G | League | - | Two-Way
-Mitchell, | Dillon | Out | G | League | - | Two-Way
-Robinson, | Mitchell | Questionable | Injury/Illness | - | Illness
-Williams, | Amari | Out | G | League | - | Two-Way
-08:30 | (ET) | MEM@MIN | Memphis | Grizzlies | NOT | YET | SUBMITTED
-Minnesota | Timberwolves | NOT | YET | SUBMITTED
-09:00 | (ET) | DAL@PHX | Dallas | Mavericks | NOT | YET | SUBMITTED
-Phoenix | Suns | NOT | YET | SUBMITTED
+12/10/2026 | 07:00 | (ET) | CHI@ORL | Chicago | Bulls | NOT | YET | SUBMITTED
+Orlando | Magic | NOT | YET | SUBMITTED
+DET@PHI | Detroit | Pistons | NOT | YET | SUBMITTED
+Philadelphia | 76ers | NOT | YET | SUBMITTED
+IND@WAS | Indiana | Pacers | NOT | YET | SUBMITTED
+Washington | Wizards | NOT | YET | SUBMITTED
+NYK@CHA | New | York | Knicks | NOT | YET | SUBMITTED
+Charlotte | Hornets | NOT | YET | SUBMITTED
+07:30 | (ET) | CLE@MIA | Cleveland | Cavaliers | NOT | YET | SUBMITTED
+Miami | Heat | NOT | YET | SUBMITTED
+NOP@BKN | New | Orleans | Pelicans | NOT | YET | SUBMITTED
+Brooklyn | Nets | NOT | YET | SUBMITTED
+08:00 | (ET) | POR@DAL | Portland | Trail | Blazers | NOT | YET | SUBMITTED
+Dallas | Mavericks | NOT | YET | SUBMITTED
+TOR@MIL | Toronto | Raptors | NOT | YET | SUBMITTED
+Milwaukee | Bucks | NOT | YET | SUBMITTED
+09:00 | (ET) | OKC@PHX | Oklahoma | City | Thunder | NOT | YET | SUBMITTED
 Page | 1 | of | 2
-Injury | Report: | 11/26/26 | 02:45 | PM
-09:30 | (ET) | DEN@UTA | Denver | Nuggets | NOT | YET | SUBMITTED
-Utah | Jazz | NOT | YET | SUBMITTED
-GSW@POR | Golden | State | Warriors | NOT | YET | SUBMITTED
-Portland | Trail | Blazers | NOT | YET | SUBMITTED
-LAL@SAS | Los | Angeles | Lakers | NOT | YET | SUBMITTED
-San | Antonio | Spurs | NOT | YET | SUBMITTED
-NOP@LAC | New | Orleans | Pelicans | NOT | YET | SUBMITTED
+Injury | Report: | 12/09/26 | 12:15 | AM
+Phoenix | Suns | NOT | YET | SUBMITTED
+10:00 | (ET) | DEN@GSW | Denver | Nuggets | NOT | YET | SUBMITTED
+Golden | State | Warriors | NOT | YET | SUBMITTED
+MIN@SAC | Minnesota | Timberwolves | NOT | YET | SUBMITTED
+Sacramento | Kings | NOT | YET | SUBMITTED
+UTA@LAL | Utah | Jazz | NOT | YET | SUBMITTED
+Los | Angeles | Lakers | NOT | YET | SUBMITTED
+10:30 | (ET) | HOU@LAC | Houston | Rockets | NOT | YET | SUBMITTED
 LA | Clippers | NOT | YET | SUBMITTED
 Page | 2 | of | 2
