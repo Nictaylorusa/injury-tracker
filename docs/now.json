@@ -1,22 +1,103 @@
 {
- "status": "parse_failed",
- "detail": "Read the report 2026-12-09_01_00PM but found only 0 player rows.",
- "report_file": "2026-12-08_10_45PM",
- "report_time_utc": "2026-12-09T03:45Z",
- "report_time_et": "2026-12-08 22:45",
- "rows": 14,
- "teams_not_submitted": [],
+ "status": "ok",
+ "detail": "Read 2026-12-09_02_15PM: 6 player rows, 5 kept for Right now.",
+ "report_file": "2026-12-09_02_15PM",
+ "report_time_utc": "2026-12-09T19:15Z",
+ "report_time_et": "2026-12-09 14:15",
+ "rows": 5,
+ "teams_not_submitted": [
+  "Bulls",
+  "Pistons",
+  "76ers",
+  "Pacers",
+  "Wizards",
+  "Knicks",
+  "Hornets",
+  "Cavaliers",
+  "Heat",
+  "Pelicans",
+  "Nets",
+  "Blazers",
+  "Mavericks",
+  "Raptors",
+  "Bucks",
+  "Thunder",
+  "Suns",
+  "Nuggets",
+  "Warriors",
+  "Timberwolves",
+  "Kings",
+  "Jazz",
+  "Lakers",
+  "Rockets",
+  "Clippers"
+ ],
  "parser": 2,
  "games": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-10",
    "time": "07:00",
-   "matchup": "BOS@ATL"
+   "matchup": "CHI@ORL"
   },
   {
-   "date": "2026-12-08",
-   "time": "09:30",
-   "matchup": "SAS@MEM"
+   "date": "2026-12-10",
+   "time": "07:00",
+   "matchup": "DET@PHI"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:00",
+   "matchup": "IND@WAS"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:00",
+   "matchup": "NYK@CHA"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:30",
+   "matchup": "CLE@MIA"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:30",
+   "matchup": "NOP@BKN"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:00",
+   "matchup": "POR@DAL"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:00",
+   "matchup": "TOR@MIL"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:00",
+   "matchup": "OKC@PHX"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00",
+   "matchup": "DEN@GSW"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00",
+   "matchup": "MIN@SAC"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00",
+   "matchup": "UTA@LAL"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:30",
+   "matchup": "HOU@LAC"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
