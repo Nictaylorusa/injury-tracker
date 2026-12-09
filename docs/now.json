@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-09_02_15PM: 6 player rows, 5 kept for Right now.",
- "report_file": "2026-12-09_02_15PM",
- "report_time_utc": "2026-12-09T19:15Z",
- "report_time_et": "2026-12-09 14:15",
- "rows": 5,
+ "detail": "Read 2026-12-09_03_30PM: 11 player rows, 7 kept for Right now.",
+ "report_file": "2026-12-09_03_30PM",
+ "report_time_utc": "2026-12-09T20:30Z",
+ "report_time_et": "2026-12-09 15:30",
+ "rows": 7,
  "teams_not_submitted": [
-  "Bulls",
   "Pistons",
   "76ers",
   "Pacers",
