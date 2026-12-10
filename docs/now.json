@@ -1,17 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-09_07_15PM: 89 player rows, 58 kept for Right now.",
- "report_file": "2026-12-09_07_15PM",
- "report_time_utc": "2026-12-10T00:15Z",
- "report_time_et": "2026-12-09 19:15",
- "rows": 58,
- "teams_not_submitted": [
-  "Timberwolves",
-  "Kings",
-  "Jazz",
-  "Lakers",
-  "Clippers"
- ],
+ "detail": "Read 2026-12-09_09_15PM: 113 player rows, 76 kept for Right now.",
+ "report_file": "2026-12-09_09_15PM",
+ "report_time_utc": "2026-12-10T02:15Z",
+ "report_time_et": "2026-12-09 21:15",
+ "rows": 76,
+ "teams_not_submitted": [],
  "parser": 2,
  "games": [
   {
