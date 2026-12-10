@@ -1,11 +1,14 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-09_11_00PM: 113 player rows, 76 kept for Right now.",
- "report_file": "2026-12-09_11_00PM",
- "report_time_utc": "2026-12-10T04:00Z",
- "report_time_et": "2026-12-09 23:00",
+ "detail": "Read 2026-12-10_12_45AM: 113 player rows, 76 kept for Right now.",
+ "report_file": "2026-12-10_12_45AM",
+ "report_time_utc": "2026-12-10T05:45Z",
+ "report_time_et": "2026-12-10 00:45",
  "rows": 76,
- "teams_not_submitted": [],
+ "teams_not_submitted": [
+  "Spurs",
+  "Celtics"
+ ],
  "parser": 2,
  "games": [
   {
@@ -72,6 +75,11 @@
    "date": "2026-12-10",
    "time": "10:30",
    "matchup": "HOU@LAC"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:00",
+   "matchup": "SAS@BOS"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
