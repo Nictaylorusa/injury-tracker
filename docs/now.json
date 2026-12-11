@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-11_09_00AM: 6 player rows, 5 kept for Right now.",
- "report_file": "2026-12-11_09_00AM",
- "report_time_utc": "2026-12-11T14:00Z",
- "report_time_et": "2026-12-11 09:00",
+ "detail": "Read 2026-12-11_10_45AM: 6 player rows, 5 kept for Right now.",
+ "report_file": "2026-12-11_10_45AM",
+ "report_time_utc": "2026-12-11T15:45Z",
+ "report_time_et": "2026-12-11 10:45",
  "rows": 5,
  "teams_not_submitted": [
   "Bucks",
