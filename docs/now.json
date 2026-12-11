@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-11_12_15PM: 6 player rows, 5 kept for Right now.",
- "report_file": "2026-12-11_12_15PM",
- "report_time_utc": "2026-12-11T17:15Z",
- "report_time_et": "2026-12-11 12:15",
- "rows": 5,
+ "detail": "Read 2026-12-11_01_30PM: 12 player rows, 10 kept for Right now.",
+ "report_file": "2026-12-11_01_30PM",
+ "report_time_utc": "2026-12-11T18:30Z",
+ "report_time_et": "2026-12-11 13:30",
+ "rows": 10,
  "teams_not_submitted": [
   "Bucks",
   "Grizzlies",
@@ -12,7 +12,6 @@
   "Wizards",
   "Magic",
   "76ers",
-  "Warriors",
   "Cavaliers",
   "Knicks",
   "Heat",
