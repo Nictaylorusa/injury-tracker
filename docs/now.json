@@ -1,82 +1,74 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-10_10_30PM: 133 player rows, 87 kept for Right now.",
- "report_file": "2026-12-10_10_30PM",
- "report_time_utc": "2026-12-11T03:30Z",
- "report_time_et": "2026-12-10 22:30",
- "rows": 87,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-11_12_15AM: 6 player rows, 5 kept for Right now.",
+ "report_file": "2026-12-11_12_15AM",
+ "report_time_utc": "2026-12-11T05:15Z",
+ "report_time_et": "2026-12-11 00:15",
+ "rows": 5,
+ "teams_not_submitted": [
+  "Bucks",
+  "Grizzlies",
+  "Hornets",
+  "Wizards",
+  "Magic",
+  "76ers",
+  "Warriors",
+  "Cavaliers",
+  "Knicks",
+  "Heat",
+  "Timberwolves",
+  "Suns",
+  "Nuggets",
+  "Jazz",
+  "Hawks",
+  "Blazers"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-10",
-   "time": "07:00",
-   "matchup": "CHI@ORL"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:00",
-   "matchup": "DET@PHI"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:00",
-   "matchup": "IND@WAS"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:00",
-   "matchup": "NYK@CHA"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:30",
-   "matchup": "CLE@MIA"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:30",
-   "matchup": "NOP@BKN"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "08:00",
-   "matchup": "POR@DAL"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "08:00",
-   "matchup": "TOR@MIL"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "09:00",
-   "matchup": "OKC@PHX"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:00",
-   "matchup": "DEN@GSW"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:00",
-   "matchup": "MIN@SAC"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:00",
-   "matchup": "UTA@LAL"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:30",
-   "matchup": "HOU@LAC"
-  },
   {
    "date": "2026-12-11",
    "time": "08:00",
    "matchup": "SAS@BOS"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "05:00",
+   "matchup": "MIL@MEM"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "07:00",
+   "matchup": "CHA@WAS"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "07:30",
+   "matchup": "ORL@PHI"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "08:00",
+   "matchup": "GSW@CLE"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "08:30",
+   "matchup": "NYK@MIA"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "09:00",
+   "matchup": "MIN@PHX"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "09:30",
+   "matchup": "DEN@UTA"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "10:00",
+   "matchup": "ATL@POR"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
