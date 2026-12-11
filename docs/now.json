@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-11_05_30PM: 48 player rows, 34 kept for Right now.",
- "report_file": "2026-12-11_05_30PM",
- "report_time_utc": "2026-12-11T22:30Z",
- "report_time_et": "2026-12-11 17:30",
- "rows": 34,
+ "detail": "Read 2026-12-11_06_30PM: 53 player rows, 39 kept for Right now.",
+ "report_file": "2026-12-11_06_30PM",
+ "report_time_utc": "2026-12-11T23:30Z",
+ "report_time_et": "2026-12-11 18:30",
+ "rows": 39,
  "teams_not_submitted": [
-  "Grizzlies",
   "Timberwolves",
   "Suns",
   "Nuggets",
