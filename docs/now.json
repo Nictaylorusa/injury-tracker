@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-10_08_45PM: 129 player rows, 85 kept for Right now.",
- "report_file": "2026-12-10_08_45PM",
- "report_time_utc": "2026-12-11T01:45Z",
- "report_time_et": "2026-12-10 20:45",
- "rows": 85,
+ "detail": "Read 2026-12-10_10_30PM: 133 player rows, 87 kept for Right now.",
+ "report_file": "2026-12-10_10_30PM",
+ "report_time_utc": "2026-12-11T03:30Z",
+ "report_time_et": "2026-12-10 22:30",
+ "rows": 87,
  "teams_not_submitted": [],
  "parser": 2,
  "games": [
