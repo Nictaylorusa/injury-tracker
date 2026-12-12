@@ -1,14 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-11_07_45PM: 72 player rows, 49 kept for Right now.",
- "report_file": "2026-12-11_07_45PM",
- "report_time_utc": "2026-12-12T00:45Z",
- "report_time_et": "2026-12-11 19:45",
- "rows": 49,
- "teams_not_submitted": [
-  "Hawks",
-  "Blazers"
- ],
+ "detail": "Read 2026-12-11_09_45PM: 84 player rows, 59 kept for Right now.",
+ "report_file": "2026-12-11_09_45PM",
+ "report_time_utc": "2026-12-12T02:45Z",
+ "report_time_et": "2026-12-11 21:45",
+ "rows": 59,
+ "teams_not_submitted": [],
  "parser": 2,
  "games": [
   {
