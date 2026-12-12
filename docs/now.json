@@ -1,14 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-12_05_30PM: 111 player rows, 76 kept for Right now.",
- "report_file": "2026-12-12_05_30PM",
- "report_time_utc": "2026-12-12T22:30Z",
- "report_time_et": "2026-12-12 17:30",
- "rows": 76,
+ "detail": "Read 2026-12-12_06_30PM: 126 player rows, 88 kept for Right now.",
+ "report_file": "2026-12-12_06_30PM",
+ "report_time_utc": "2026-12-12T23:30Z",
+ "report_time_et": "2026-12-12 18:30",
+ "rows": 88,
  "teams_not_submitted": [
-  "Thunder",
-  "Clippers",
-  "Spurs",
   "Pelicans",
   "Kings"
  ],
