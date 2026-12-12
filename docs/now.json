@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-12_01_45PM: 80 player rows, 58 kept for Right now.",
- "report_file": "2026-12-12_01_45PM",
- "report_time_utc": "2026-12-12T18:45Z",
- "report_time_et": "2026-12-12 13:45",
+ "detail": "Read 2026-12-12_03_15PM: 80 player rows, 58 kept for Right now.",
+ "report_file": "2026-12-12_03_15PM",
+ "report_time_utc": "2026-12-12T20:15Z",
+ "report_time_et": "2026-12-12 15:15",
  "rows": 58,
  "teams_not_submitted": [
   "Celtics",
@@ -12,7 +12,6 @@
   "Thunder",
   "Pistons",
   "Pacers",
-  "Rockets",
   "Bulls",
   "Clippers",
   "Spurs",
