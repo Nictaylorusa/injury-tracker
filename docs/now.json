@@ -1,15 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-11_06_30PM: 53 player rows, 39 kept for Right now.",
- "report_file": "2026-12-11_06_30PM",
- "report_time_utc": "2026-12-11T23:30Z",
- "report_time_et": "2026-12-11 18:30",
- "rows": 39,
+ "detail": "Read 2026-12-11_07_45PM: 72 player rows, 49 kept for Right now.",
+ "report_file": "2026-12-11_07_45PM",
+ "report_time_utc": "2026-12-12T00:45Z",
+ "report_time_et": "2026-12-11 19:45",
+ "rows": 49,
  "teams_not_submitted": [
-  "Timberwolves",
-  "Suns",
-  "Nuggets",
-  "Jazz",
   "Hawks",
   "Blazers"
  ],
