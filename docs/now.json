@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-14_02_45PM: 104 player rows, 75 kept for Right now.",
- "report_file": "2026-12-14_02_45PM",
- "report_time_utc": "2026-12-14T19:45Z",
- "report_time_et": "2026-12-14 14:45",
- "rows": 75,
+ "detail": "Read 2026-12-14_04_00PM: 110 player rows, 77 kept for Right now.",
+ "report_file": "2026-12-14_04_00PM",
+ "report_time_utc": "2026-12-14T21:00Z",
+ "report_time_et": "2026-12-14 16:00",
+ "rows": 77,
  "teams_not_submitted": [
-  "Pelicans",
   "Spurs",
   "Cavaliers",
   "Nuggets",
