@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-13_07_45PM: 131 player rows, 87 kept for Right now.",
- "report_file": "2026-12-13_07_45PM",
- "report_time_utc": "2026-12-14T00:45Z",
- "report_time_et": "2026-12-13 19:45",
- "rows": 87,
+ "detail": "Read 2026-12-13_09_45PM: 134 player rows, 90 kept for Right now.",
+ "report_file": "2026-12-13_09_45PM",
+ "report_time_utc": "2026-12-14T02:45Z",
+ "report_time_et": "2026-12-13 21:45",
+ "rows": 90,
  "teams_not_submitted": [
   "Nets",
   "Pistons",
@@ -12,8 +12,7 @@
   "Celtics",
   "Bulls",
   "Rockets",
-  "Pelicans",
-  "Lakers"
+  "Pelicans"
  ],
  "parser": 2,
  "games": [
