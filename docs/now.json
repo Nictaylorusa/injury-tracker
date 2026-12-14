@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-13_11_30PM: 134 player rows, 90 kept for Right now.",
- "report_file": "2026-12-13_11_30PM",
- "report_time_utc": "2026-12-14T04:30Z",
- "report_time_et": "2026-12-13 23:30",
- "rows": 90,
+ "detail": "Read 2026-12-14_01_45AM: 73 player rows, 57 kept for Right now.",
+ "report_file": "2026-12-14_01_45AM",
+ "report_time_utc": "2026-12-14T06:45Z",
+ "report_time_et": "2026-12-14 01:45",
+ "rows": 57,
  "teams_not_submitted": [
   "Nets",
   "Pistons",
@@ -12,40 +12,14 @@
   "Celtics",
   "Bulls",
   "Rockets",
-  "Pelicans"
+  "Pelicans",
+  "Spurs",
+  "Cavaliers",
+  "Nuggets",
+  "Blazers"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-13",
-   "time": "03:00",
-   "matchup": "BOS@BKN"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "03:30",
-   "matchup": "TOR@OKC"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "05:00",
-   "matchup": "DET@IND"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "06:00",
-   "matchup": "HOU@CHI"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "07:00",
-   "matchup": "LAC@SAS"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "09:00",
-   "matchup": "NOP@SAC"
-  },
   {
    "date": "2026-12-14",
    "time": "07:00",
@@ -100,6 +74,16 @@
    "date": "2026-12-14",
    "time": "10:00",
    "matchup": "NOP@LAL"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "08:00",
+   "matchup": "SAS@CLE"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:00",
+   "matchup": "DEN@POR"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
