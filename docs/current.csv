@@ -1,84 +1,92 @@
 Team,Player,Status,Category,Injury,Game_Date,Matchup,Report_Time,Game_Time
-76ers,Ariel Hukporti,Out,Injury,Right Achilles Tendon Rupture / Tear,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-76ers,Dean Wade,Out,Injury,Left Hamstring Injury Management,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-76ers,Dominick Barlow,Available,Injury,Right Knee Sprain,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-76ers,Jaylen Brown,Out,Injury,Left Hamstring Injury Management,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-76ers,Joel Embiid,Available,Injury,Left Hip Soreness / Tightness,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Bucks,Gary Trent Jr.,Available,Injury,Left Adductor injury management,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Bucks,Jaime Jaquez Jr.,Out,Injury,Left Ankle Inflammation,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Bucks,Kyle Kuzma,Out,Injury,Right Adductor,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Bucks,Myles Turner,Out,Injury,Right MCL Sprain,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-14,MIA@CHI,2026-12-14 18:45,08:00
-Bulls,Leonard Miller,Out,Illness,Illness,2026-12-14,MIA@CHI,2026-12-14 18:45,08:00
-Cavaliers,Nae'Qwan Tomlin,Out,Injury,Low Back Stress Reaction,2026-12-15,SAS@CLE,2026-12-14 18:45,08:00
-Grizzlies,Cameron Boozer,Out,Injury,Right Medial Ankle Sprain,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Grizzlies,GG Jackson,Out,Injury,Left 5th Metatarsal Fracture,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Grizzlies,Karim Lopez,Out,Injury,Right Hamstring Strain,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Grizzlies,Richie Saunders,Out,Injury,Right Knee Surgery,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Grizzlies,Ty Jerome,Out,Injury,Right Hamstring Strain,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Hawks,Jalen Johnson,Out,Injury,Left Ankle Sprain,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Hawks,Luguentz Dort,Questionable,Injury,Left Shoulder AC joint sprain,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Heat,Giannis Antetokounmpo,Available,Injury,Left Toe soreness,2026-12-14,MIA@CHI,2026-12-14 18:45,08:00
-Heat,Pelle Larsson,Available,Injury,Left Ankle Sprain,2026-12-14,MIA@CHI,2026-12-14 18:45,08:00
-Hornets,Kon Knueppel,Out,Injury,Left Hamstring Strain,2026-12-14,TOR@CHA,2026-12-14 18:45,07:00
-Jazz,Jaren Jackson Jr.,Questionable,Injury,Right MCL Tear,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Jazz,Josh Green,Out,Injury,Right Ankle Sprain,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Knicks,Andre Drummond,Questionable,Illness,Illness,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Knicks,Jalen Brunson,Available,Injury,Left Wrist Soreness,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Knicks,Jordan Clarkson,Out,Injury,Right Plantar Fasciitis,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Knicks,Miles McBride,Out,Injury,Left Athletic Pubalgia,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Lakers,Bronny James,Out,Illness,Illness,2026-12-14,NOP@LAL,2026-12-14 18:45,10:00
-Lakers,Luka Doncic,Out,Injury,Right Calf Contusion,2026-12-14,NOP@LAL,2026-12-14 18:45,10:00
-Lakers,Quentin Grimes,Available,Injury,Right Finger Splint,2026-12-14,NOP@LAL,2026-12-14 18:45,10:00
-Magic,Franz Wagner,Out,Injury,Left Ankle Sprain,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Magic,Goga Bitadze,Available,Injury,Face mask,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Magic,Izaiyah Nelson,Out,Injury,Left Ankle injury recovery,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Magic,Jonathan Isaac,Out,Injury,Left Knee Injury Management,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Magic,Noah Penda,Out,Injury,Right Partially torn hamstring,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Magic,Paolo Banchero,Out,Injury,Right High Ankle Sprain,2026-12-14,PHI@ORL,2026-12-14 18:45,07:00
-Mavericks,Caleb Martin,Available,Injury,Right Thumb Splint,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Mavericks,Dereck Lively II,Out,Injury,Right Foot Surgery,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Mavericks,Kyrie Irving,Doubtful,Injury,Left Thumb Splint,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Mavericks,Moussa Cisse,Probable,Injury,Right Shoulder Sprain,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Mavericks,Sergio de Larrea,Out,Injury,Right Knee Sprain,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Mavericks,Tarik Biberovic,Out,Injury,Right Heel Bursitis,2026-12-14,MIL@DAL,2026-12-14 18:45,08:00
-Nets,Moritz Wagner,Out,Injury,Left Knee Injury Management,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Nets,Nolan Traore,Out,Injury,Right Hamstring Strain,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Nets,Trey Murphy III,Out,Injury,Bilateral Patellar Tendinopathy Injury Management,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Pelicans,Bennedict Mathurin,Out,Injury,Left Plantar Fasciitis,2026-12-14,NOP@LAL,2026-12-14 18:45,10:00
-Pelicans,Karlo Matkovic,Out,Injury,Left Achilles Tendinitis,2026-12-14,NOP@LAL,2026-12-14 18:45,10:00
-Pistons,Cade Cunningham,Out,Injury,Right Knee Tendinopathy,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Pistons,Jalen Duren,Out,Injury,"Right Hamstring Strain, Left Ankle Sprain",2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Pistons,Javonte Green,Out,Injury,Left Adductor Strain,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Pistons,Paul Reed,Out,Injury,Right Ankle Sprain,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Pistons,Taurean Prince,Out,Injury,Right Knee Arthroscopy,2026-12-14,BKN@DET,2026-12-14 18:45,07:00
-Raptors,Collin Murray-Boyles,Out,Injury,Left Shin / Tibia Contusion,2026-12-14,TOR@CHA,2026-12-14 18:45,07:00
-Raptors,RJ Barrett,Out,Injury,Right Hamstring Injury Management,2026-12-14,TOR@CHA,2026-12-14 18:45,07:00
-Raptors,Trayce Jackson-Davis,Out,Injury,Left Ankle Sprain,2026-12-14,TOR@CHA,2026-12-14 18:45,07:00
-Rockets,Alperen Sengun,Questionable,Illness,Illness,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Rockets,Fred VanVleet,Out,Injury,Right Knee Injury Management,2026-12-14,NYK@HOU,2026-12-14 18:45,08:30
-Spurs,De'Aaron Fox,Out,Injury,Right Hamstring Strain,2026-12-15,SAS@CLE,2026-12-14 18:45,08:00
-Spurs,Dylan Harper,Questionable,Injury,Right Ankle Soreness,2026-12-15,SAS@CLE,2026-12-14 18:45,08:00
-Spurs,Jayden Quaintance,Out,Injury,Right Knee Surgery,2026-12-15,SAS@CLE,2026-12-14 18:45,08:00
-Spurs,Keldon Johnson,Out,Injury,Right Hamstring Strain,2026-12-15,SAS@CLE,2026-12-14 18:45,08:00
-Suns,Khaman Maluach,Questionable,Injury,Left Ankle Sprain,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Suns,Luke Kennard,Out,Injury,Cervical Thoracic Sprain,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Suns,Mark Williams,Out,Injury,Left Shoulder Surgery,2026-12-14,ATL@PHX,2026-12-14 18:45,09:00
-Timberwolves,Anthony Edwards,Out,Injury,Right Knee Arthroscopy,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Timberwolves,Donte DiVincenzo,Out,Injury,Right Achilles Tendon Repair / Surgery,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Timberwolves,Jaylen Clark,Out,Injury,Right Hamstring Strain,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Timberwolves,Joan Beringer,Questionable,Injury,Left Knee Sprain,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Timberwolves,LaMelo Ball,Questionable,Injury,Left Ankle Sprain,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Timberwolves,Terrence Shannon Jr,Out,Injury,Left Wrist Contusion,2026-12-14,MIN@UTA,2026-12-14 18:45,09:00
-Warriors,Draymond Green,Questionable,Injury,Right Shoulder Impingement,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Warriors,Gary Payton II,Available,Injury,Left Knee Effusion /,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Warriors,Jimmy Butler III,Out,Injury,Right ACL Repair / Surgery,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Warriors,Moses Moody,Out,Injury,Left Patellar Tendon Repair / Surgery,2026-12-14,GSW@MEM,2026-12-14 18:45,08:00
-Wizards,Jamir Watkins,Out,Injury,Left ACL Repair / Surgery,2026-12-14,WAS@BOS,2026-12-14 18:45,07:30
-Wizards,Justin Champagnie,Out,Injury,Right Foot Surgery,2026-12-14,WAS@BOS,2026-12-14 18:45,07:30
-Wizards,Kyshawn George,Available,Injury,Left Wrist Contusion,2026-12-14,WAS@BOS,2026-12-14 18:45,07:30
-Wizards,Tristan Vukcevic,Out,Injury,Left Hip Impingement,2026-12-14,WAS@BOS,2026-12-14 18:45,07:30
+76ers,Ariel Hukporti,Out,Injury,Right Achilles Tendon Rupture / Tear,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+76ers,Dean Wade,Out,Injury,Left Hamstring Injury Management,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+76ers,Dominick Barlow,Available,Injury,Right Knee Sprain,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+76ers,Jaylen Brown,Out,Injury,Left Hamstring Injury Management,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+76ers,Joel Embiid,Available,Injury,Left Hip Soreness / Tightness,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Blazers,Damian Lillard,Doubtful,Injury,Right Calf Injury Management,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Blazers,Hansen Yang,Out,Injury,Left Ankle Sprain,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Blazers,Jrue Holiday,Out,Injury,Left Shoulder Strain,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Blazers,Shaedon Sharpe,Out,Injury,Right Meniscus Surgery,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Blazers,Toumani Camara,Questionable,Illness,Illness,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Blazers,Vit Krejci,Out,Injury,Left Ankle Fracture,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Bucks,Gary Trent Jr.,Available,Injury,Left Adductor injury management,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Bucks,Jaime Jaquez Jr.,Out,Injury,Left Ankle Inflammation,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Bucks,Kyle Kuzma,Out,Injury,Right Adductor,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Bucks,Myles Turner,Out,Injury,Right MCL Sprain,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-14,MIA@CHI,2026-12-14 20:15,08:00
+Bulls,Leonard Miller,Out,Illness,Illness,2026-12-14,MIA@CHI,2026-12-14 20:15,08:00
+Cavaliers,Nae'Qwan Tomlin,Out,Injury,Low Back Stress Reaction,2026-12-15,SAS@CLE,2026-12-14 20:15,08:00
+Grizzlies,Cameron Boozer,Out,Injury,Right Medial Ankle Sprain,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Grizzlies,GG Jackson,Out,Injury,Left 5th Metatarsal Fracture,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Grizzlies,Karim Lopez,Out,Injury,Right Hamstring Strain,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Grizzlies,Richie Saunders,Out,Injury,Right Knee Surgery,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Grizzlies,Ty Jerome,Out,Injury,Right Hamstring Strain,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Hawks,Jalen Johnson,Out,Injury,Left Ankle Sprain,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Hawks,Luguentz Dort,Available,Injury,Left Shoulder AC joint sprain,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Heat,Giannis Antetokounmpo,Available,Injury,Left Toe soreness,2026-12-14,MIA@CHI,2026-12-14 20:15,08:00
+Heat,Pelle Larsson,Available,Injury,Left Ankle Sprain,2026-12-14,MIA@CHI,2026-12-14 20:15,08:00
+Hornets,Kon Knueppel,Out,Injury,Left Hamstring Strain,2026-12-14,TOR@CHA,2026-12-14 20:15,07:00
+Jazz,Jaren Jackson Jr.,Available,Injury,Right MCL Tear,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Jazz,Josh Green,Out,Injury,Right Ankle Sprain,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Knicks,Andre Drummond,Available,Illness,Illness,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Knicks,Jalen Brunson,Available,Injury,Left Wrist Soreness,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Knicks,Jordan Clarkson,Out,Injury,Right Plantar Fasciitis,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Knicks,Miles McBride,Out,Injury,Left Athletic Pubalgia,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Lakers,Bronny James,Out,Illness,Illness,2026-12-14,NOP@LAL,2026-12-14 20:15,10:00
+Lakers,Luka Doncic,Out,Injury,Right Calf Contusion,2026-12-14,NOP@LAL,2026-12-14 20:15,10:00
+Lakers,Quentin Grimes,Available,Injury,Right Finger Splint,2026-12-14,NOP@LAL,2026-12-14 20:15,10:00
+Magic,Franz Wagner,Out,Injury,Left Ankle Sprain,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Magic,Goga Bitadze,Available,Injury,Face mask,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Magic,Izaiyah Nelson,Out,Injury,Left Ankle injury recovery,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Magic,Jonathan Isaac,Out,Injury,Left Knee Injury Management,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Magic,Noah Penda,Out,Injury,Right Partially torn hamstring,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Magic,Paolo Banchero,Out,Injury,Right High Ankle Sprain,2026-12-14,PHI@ORL,2026-12-14 20:15,07:00
+Mavericks,Caleb Martin,Available,Injury,Right Thumb Splint,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Mavericks,Dereck Lively II,Out,Injury,Right Foot Surgery,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Mavericks,Kyrie Irving,Out,Injury,Left Thumb Splint,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Mavericks,Moussa Cisse,Available,Injury,Right Shoulder Sprain,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Mavericks,Sergio de Larrea,Out,Injury,Right Knee Sprain,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Mavericks,Tarik Biberovic,Out,Injury,Right Heel Bursitis,2026-12-14,MIL@DAL,2026-12-14 20:15,08:00
+Nets,Moritz Wagner,Out,Injury,Left Knee Injury Management,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Nets,Nolan Traore,Out,Injury,Right Hamstring Strain,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Nets,Trey Murphy III,Out,Injury,Bilateral Patellar Tendinopathy Injury Management,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Nuggets,Spencer Jones,Out,Injury,Left Thumb Sprain,2026-12-15,DEN@POR,2026-12-14 20:15,11:00
+Pelicans,Bennedict Mathurin,Out,Injury,Left Plantar Fasciitis,2026-12-14,NOP@LAL,2026-12-14 20:15,10:00
+Pelicans,Karlo Matkovic,Out,Injury,Left Achilles Tendinitis,2026-12-14,NOP@LAL,2026-12-14 20:15,10:00
+Pistons,Cade Cunningham,Out,Injury,Right Knee Tendinopathy,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Pistons,Jalen Duren,Out,Injury,"Right Hamstring Strain, Left Ankle Sprain",2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Pistons,Javonte Green,Out,Injury,Left Adductor Strain,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Pistons,Paul Reed,Out,Injury,Right Ankle Sprain,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Pistons,Taurean Prince,Out,Injury,Right Knee Arthroscopy,2026-12-14,BKN@DET,2026-12-14 20:15,07:00
+Raptors,Collin Murray-Boyles,Out,Injury,Left Shin / Tibia Contusion,2026-12-14,TOR@CHA,2026-12-14 20:15,07:00
+Raptors,RJ Barrett,Out,Injury,Right Hamstring Injury Management,2026-12-14,TOR@CHA,2026-12-14 20:15,07:00
+Raptors,Trayce Jackson-Davis,Out,Injury,Left Ankle Sprain,2026-12-14,TOR@CHA,2026-12-14 20:15,07:00
+Rockets,Alperen Sengun,Out,Illness,Illness,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Rockets,Fred VanVleet,Out,Injury,Right Knee Injury Management,2026-12-14,NYK@HOU,2026-12-14 20:15,08:30
+Spurs,De'Aaron Fox,Out,Injury,Right Hamstring Strain,2026-12-15,SAS@CLE,2026-12-14 20:15,08:00
+Spurs,Dylan Harper,Questionable,Injury,Right Ankle Soreness,2026-12-15,SAS@CLE,2026-12-14 20:15,08:00
+Spurs,Jayden Quaintance,Out,Injury,Right Knee Surgery,2026-12-15,SAS@CLE,2026-12-14 20:15,08:00
+Spurs,Keldon Johnson,Out,Injury,Right Hamstring Strain,2026-12-15,SAS@CLE,2026-12-14 20:15,08:00
+Suns,Khaman Maluach,Available,Injury,Left Ankle Sprain,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Suns,Koa Peat,Out,Injury,Left Ankle Soreness,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Suns,Luke Kennard,Out,Injury,Cervical Thoracic Sprain,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Suns,Mark Williams,Out,Injury,Left Shoulder Surgery,2026-12-14,ATL@PHX,2026-12-14 20:15,09:00
+Timberwolves,Anthony Edwards,Out,Injury,Right Knee Arthroscopy,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Timberwolves,Donte DiVincenzo,Out,Injury,Right Achilles Tendon Repair / Surgery,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Timberwolves,Jaylen Clark,Out,Injury,Right Hamstring Strain,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Timberwolves,Joan Beringer,Available,Injury,Left Knee Sprain,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Timberwolves,LaMelo Ball,Available,Injury,Left Ankle Sprain,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Timberwolves,Terrence Shannon Jr,Out,Injury,Left Wrist Contusion,2026-12-14,MIN@UTA,2026-12-14 20:15,09:00
+Warriors,Draymond Green,Available,Injury,Right Shoulder Impingement,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Warriors,Gary Payton II,Available,Injury,Left Knee Effusion /,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Warriors,Jimmy Butler III,Out,Injury,Right ACL Repair / Surgery,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Warriors,Moses Moody,Out,Injury,Left Patellar Tendon Repair / Surgery,2026-12-14,GSW@MEM,2026-12-14 20:15,08:00
+Wizards,Jamir Watkins,Out,Injury,Left ACL Repair / Surgery,2026-12-14,WAS@BOS,2026-12-14 20:15,07:30
+Wizards,Justin Champagnie,Out,Injury,Right Foot Surgery,2026-12-14,WAS@BOS,2026-12-14 20:15,07:30
+Wizards,Kyshawn George,Available,Injury,Left Wrist Contusion,2026-12-14,WAS@BOS,2026-12-14 20:15,07:30
+Wizards,Tristan Vukcevic,Out,Injury,Left Hip Impingement,2026-12-14,WAS@BOS,2026-12-14 20:15,07:30
