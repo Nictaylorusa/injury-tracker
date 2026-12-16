@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-16_03_00AM: 114 player rows, 78 kept for Right now.",
- "report_file": "2026-12-16_03_00AM",
- "report_time_utc": "2026-12-16T08:00Z",
- "report_time_et": "2026-12-16 03:00",
+ "detail": "Read 2026-12-16_04_00AM: 114 player rows, 78 kept for Right now.",
+ "report_file": "2026-12-16_04_00AM",
+ "report_time_utc": "2026-12-16T09:00Z",
+ "report_time_et": "2026-12-16 04:00",
  "rows": 78,
  "teams_not_submitted": [
   "Cavaliers",
