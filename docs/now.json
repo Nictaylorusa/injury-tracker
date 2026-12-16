@@ -1,26 +1,22 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-15_11_30PM: 134 player rows, 91 kept for Right now.",
- "report_file": "2026-12-15_11_30PM",
- "report_time_utc": "2026-12-16T04:30Z",
- "report_time_et": "2026-12-15 23:30",
- "rows": 91,
+ "detail": "Read 2026-12-16_12_15AM: 114 player rows, 78 kept for Right now.",
+ "report_file": "2026-12-16_12_15AM",
+ "report_time_utc": "2026-12-16T05:15Z",
+ "report_time_et": "2026-12-16 00:15",
+ "rows": 78,
  "teams_not_submitted": [
   "Cavaliers",
-  "Spurs"
+  "Spurs",
+  "Mavericks",
+  "76ers",
+  "Blazers",
+  "Pacers",
+  "Hawks",
+  "Nuggets"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-15",
-   "time": "08:00",
-   "matchup": "SAS@CLE"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:00",
-   "matchup": "DEN@POR"
-  },
   {
    "date": "2026-12-16",
    "time": "07:00",
@@ -85,6 +81,21 @@
    "date": "2026-12-16",
    "time": "09:30",
    "matchup": "LAL@MIN"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "07:00",
+   "matchup": "DAL@PHI"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "07:00",
+   "matchup": "POR@IND"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:00",
+   "matchup": "ATL@DEN"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
