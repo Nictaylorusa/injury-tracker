@@ -1,12 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-16_12_15PM: 115 player rows, 78 kept for Right now.",
- "report_file": "2026-12-16_12_15PM",
- "report_time_utc": "2026-12-16T17:15Z",
- "report_time_et": "2026-12-16 12:15",
- "rows": 78,
+ "detail": "Read 2026-12-16_01_00PM: 121 player rows, 81 kept for Right now.",
+ "report_file": "2026-12-16_01_00PM",
+ "report_time_utc": "2026-12-16T18:00Z",
+ "report_time_et": "2026-12-16 13:00",
+ "rows": 81,
  "teams_not_submitted": [
-  "Cavaliers",
   "Spurs",
   "Mavericks",
   "76ers",
