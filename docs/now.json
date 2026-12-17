@@ -1,15 +1,13 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-16_06_30PM: 144 player rows, 99 kept for Right now.",
- "report_file": "2026-12-16_06_30PM",
- "report_time_utc": "2026-12-16T23:30Z",
- "report_time_et": "2026-12-16 18:30",
- "rows": 99,
+ "detail": "Read 2026-12-16_07_00PM: 155 player rows, 104 kept for Right now.",
+ "report_file": "2026-12-16_07_00PM",
+ "report_time_utc": "2026-12-17T00:00Z",
+ "report_time_et": "2026-12-16 19:00",
+ "rows": 104,
  "teams_not_submitted": [
   "Mavericks",
-  "Pacers",
-  "Hawks",
-  "Nuggets"
+  "Pacers"
  ],
  "parser": 2,
  "games": [
