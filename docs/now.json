@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-17_11_45AM: 19 player rows, 15 kept for Right now.",
- "report_file": "2026-12-17_11_45AM",
- "report_time_utc": "2026-12-17T16:45Z",
- "report_time_et": "2026-12-17 11:45",
+ "detail": "Read 2026-12-17_12_15PM: 19 player rows, 15 kept for Right now.",
+ "report_file": "2026-12-17_12_15PM",
+ "report_time_utc": "2026-12-17T17:15Z",
+ "report_time_et": "2026-12-17 12:15",
  "rows": 15,
  "teams_not_submitted": [
   "Mavericks",
