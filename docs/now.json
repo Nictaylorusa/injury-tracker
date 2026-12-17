@@ -1,17 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-17_05_45PM: 136 player rows, 83 kept for Right now.",
- "report_file": "2026-12-17_05_45PM",
- "report_time_utc": "2026-12-17T22:45Z",
- "report_time_et": "2026-12-17 17:45",
- "rows": 83,
- "teams_not_submitted": [
-  "Spurs",
-  "Grizzlies",
-  "Lakers",
-  "Timberwolves",
-  "Suns"
- ],
+ "detail": "Read 2026-12-17_06_30PM: 160 player rows, 105 kept for Right now.",
+ "report_file": "2026-12-17_06_30PM",
+ "report_time_utc": "2026-12-17T23:30Z",
+ "report_time_et": "2026-12-17 18:30",
+ "rows": 105,
+ "teams_not_submitted": [],
  "parser": 2,
  "games": [
   {
