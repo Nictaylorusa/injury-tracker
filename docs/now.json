@@ -1,28 +1,22 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-17_11_15PM: 161 player rows, 106 kept for Right now.",
- "report_file": "2026-12-17_11_15PM",
- "report_time_utc": "2026-12-18T04:15Z",
- "report_time_et": "2026-12-17 23:15",
- "rows": 106,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-18_12_15AM: 125 player rows, 77 kept for Right now.",
+ "report_file": "2026-12-18_12_15AM",
+ "report_time_utc": "2026-12-18T05:15Z",
+ "report_time_et": "2026-12-18 00:15",
+ "rows": 77,
+ "teams_not_submitted": [
+  "Blazers",
+  "Hornets",
+  "Magic",
+  "Hawks",
+  "Bulls",
+  "Mavericks",
+  "Lakers",
+  "Nuggets"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-17",
-   "time": "07:00",
-   "matchup": "DAL@PHI"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "07:00",
-   "matchup": "POR@IND"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:00",
-   "matchup": "ATL@DEN"
-  },
   {
    "date": "2026-12-18",
    "time": "07:00",
@@ -82,6 +76,26 @@
    "date": "2026-12-18",
    "time": "08:00",
    "matchup": "SAC@NOP"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "06:00",
+   "matchup": "POR@CHA"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "07:00",
+   "matchup": "ORL@ATL"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "08:00",
+   "matchup": "CHI@DAL"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "09:00",
+   "matchup": "LAL@DEN"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
