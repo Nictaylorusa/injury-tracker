@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-18_09_15AM: 125 player rows, 77 kept for Right now.",
- "report_file": "2026-12-18_09_15AM",
- "report_time_utc": "2026-12-18T14:15Z",
- "report_time_et": "2026-12-18 09:15",
+ "detail": "Read 2026-12-18_10_00AM: 125 player rows, 77 kept for Right now.",
+ "report_file": "2026-12-18_10_00AM",
+ "report_time_utc": "2026-12-18T15:00Z",
+ "report_time_et": "2026-12-18 10:00",
  "rows": 77,
  "teams_not_submitted": [
   "Blazers",
