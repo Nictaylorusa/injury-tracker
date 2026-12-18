@@ -1,15 +1,14 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-18_05_30PM: 148 player rows, 93 kept for Right now.",
- "report_file": "2026-12-18_05_30PM",
- "report_time_utc": "2026-12-18T22:30Z",
- "report_time_et": "2026-12-18 17:30",
- "rows": 93,
+ "detail": "Read 2026-12-18_06_00PM: 157 player rows, 102 kept for Right now.",
+ "report_file": "2026-12-18_06_00PM",
+ "report_time_utc": "2026-12-18T23:00Z",
+ "report_time_et": "2026-12-18 18:00",
+ "rows": 102,
  "teams_not_submitted": [
   "Hornets",
   "Magic",
   "Bulls",
-  "Mavericks",
   "Lakers",
   "Nuggets"
  ],
