@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-19_12_45AM: 26 player rows, 19 kept for Right now.",
- "report_file": "2026-12-19_12_45AM",
- "report_time_utc": "2026-12-19T05:45Z",
- "report_time_et": "2026-12-19 00:45",
+ "detail": "Read 2026-12-19_01_30AM: 26 player rows, 19 kept for Right now.",
+ "report_file": "2026-12-19_01_30AM",
+ "report_time_utc": "2026-12-19T06:30Z",
+ "report_time_et": "2026-12-19 01:30",
  "rows": 19,
  "teams_not_submitted": [
   "Hornets",
