@@ -1,20 +1,41 @@
 Team,Player,Status,Category,Injury,Game_Date,Matchup,Report_Time,Game_Time
-Blazers,Damian Lillard,Out,Injury,Right Calf Injury Management,2026-12-19,POR@CHA,2026-12-19 12:45,06:00
-Blazers,Hansen Yang,Questionable,Injury,Left Ankle Sprain,2026-12-19,POR@CHA,2026-12-19 12:45,06:00
-Blazers,Jrue Holiday,Questionable,Injury,Left Shoulder Strain,2026-12-19,POR@CHA,2026-12-19 12:45,06:00
-Blazers,Shaedon Sharpe,Out,Injury,Right Meniscus Surgery,2026-12-19,POR@CHA,2026-12-19 12:45,06:00
-Blazers,Vit Krejci,Out,Injury,Left Ankle Fracture,2026-12-19,POR@CHA,2026-12-19 12:45,06:00
-Hawks,Aaron Wiggins,Out,Injury,Left Achilles Tendinitis,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Hawks,Jalen Johnson,Out,Injury,Right Ankle Sprain,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-19,ORL@ATL,2026-12-19 12:45,07:00
-Mavericks,Caleb Martin,Available,Injury,Right Thumb Splint,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,Dereck Lively II,Out,Injury,Right Foot Surgery,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,Jett Howard,Out,Injury,Right Knee Sprain,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,Kyrie Irving,Out,Injury,Left Knee Injury Management,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,P.J. Washington,Out,Injury,Left Fourth Finger Sprain,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,Sergio de Larrea,Questionable,Injury,Right Knee Sprain,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Mavericks,Tarik Biberovic,Doubtful,Injury,Right Heel Bursitis,2026-12-19,CHI@DAL,2026-12-19 12:45,08:00
-Nuggets,Trevon Brazile,Out,Injury,Right Thumb Sprain,2026-12-19,LAL@DEN,2026-12-19 12:45,09:00
+Blazers,Damian Lillard,Out,Injury,Right Calf Injury Management,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Blazers,Hansen Yang,Questionable,Injury,Left Ankle Sprain,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Blazers,Jrue Holiday,Questionable,Injury,Left Shoulder Strain,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Blazers,Shaedon Sharpe,Out,Injury,Right Meniscus Surgery,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Blazers,Vit Krejci,Out,Injury,Left Ankle Fracture,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Bulls,Caleb Wilson,Out,Injury,Right Metacarpal Fracture,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Jalen Smith,Doubtful,Injury,Left Calf Tightness / Soreness,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Josh Giddey,Probable,Injury,Left Shoulder Inflammation / Soreness,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Noa Essengue,Questionable,Injury,Left Pelvic Contusion,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Norman Powell,Questionable,Illness,Illness,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Patrick Williams,Probable,Injury,Right Hamstring Strain,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Bulls,Tre Jones,Questionable,Illness,Illness,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Cavaliers,Nae'Qwan Tomlin,Out,Injury,Low Back Stress Reaction,2026-12-20,UTA@CLE,2026-12-19 15:45,06:00
+Hawks,Aaron Wiggins,Out,Injury,Left Achilles Tendinitis / Tendinopathy,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hawks,Asa Newell,Out,Injury,Left Great Toe Surgery,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hawks,CJ McCollum,Out,Injury,Left Calf Strain,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hawks,Henri Veesaar,Out,Injury,Right ACL Repair / Surgery,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hawks,Jalen Johnson,Out,Injury,Right Ankle Sprain,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hawks,Mouhamed Gueye,Out,Injury,Left Foot Fracture,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Hornets,Brandon Miller,Probable,Injury,Concussion-like symptoms,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Hornets,Kon Knueppel,Out,Injury,Left Hamstring Strain,2026-12-19,POR@CHA,2026-12-19 15:45,06:00
+Lakers,Adou Thiero,Questionable,Injury,Left Orbital Contusion,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
+Lakers,Bronny James,Out,Illness,Illness,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
+Lakers,Luka Doncic,Out,Injury,Right Calf Contusion,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
+Lakers,Matisse Thybulle,Questionable,Injury,Right Knee Contusion / Bone Bruise,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
+Lakers,Quentin Grimes,Available,Injury,Right Finger Splint,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
+Magic,Franz Wagner,Out,Injury,Left Ankle Sprain,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Magic,Izaiyah Nelson,Out,Injury,Left Ankle injury recovery,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Magic,Jonathan Isaac,Out,Injury,Left Knee Injury Management,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Magic,Noah Penda,Out,Injury,Right Partially torn hamstring,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Magic,Paolo Banchero,Out,Injury,Right High Ankle Sprain,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Magic,Wendell Carter Jr.,Questionable,Injury,Left Ankle Sprain,2026-12-19,ORL@ATL,2026-12-19 15:45,07:00
+Mavericks,Caleb Martin,Available,Injury,Right Thumb Splint,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,Dereck Lively II,Out,Injury,Right Foot Surgery,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,Jett Howard,Out,Injury,Right Knee Sprain,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,Kyrie Irving,Out,Injury,Left Knee Injury Management,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,P.J. Washington,Out,Injury,Left Fourth Finger Sprain,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,Sergio de Larrea,Doubtful,Injury,Right Knee Sprain,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Mavericks,Tarik Biberovic,Out,Injury,Right Heel Bursitis,2026-12-19,CHI@DAL,2026-12-19 15:45,08:00
+Nuggets,Trevon Brazile,Out,Injury,Right Thumb Sprain,2026-12-19,LAL@DEN,2026-12-19 15:45,09:00
