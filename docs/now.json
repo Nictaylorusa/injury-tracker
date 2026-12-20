@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-20_04_45AM: 108 player rows, 72 kept for Right now.",
- "report_file": "2026-12-20_04_45AM",
- "report_time_utc": "2026-12-20T09:45Z",
- "report_time_et": "2026-12-20 04:45",
+ "detail": "Read 2026-12-20_10_30AM: 108 player rows, 72 kept for Right now.",
+ "report_file": "2026-12-20_10_30AM",
+ "report_time_utc": "2026-12-20T15:30Z",
+ "report_time_et": "2026-12-20 10:30",
  "rows": 72,
  "teams_not_submitted": [
   "Hawks",
