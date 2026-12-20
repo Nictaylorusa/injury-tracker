@@ -1,15 +1,12 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-19_06_45PM: 149 player rows, 96 kept for Right now.",
- "report_file": "2026-12-19_06_45PM",
- "report_time_utc": "2026-12-19T23:45Z",
- "report_time_et": "2026-12-19 18:45",
- "rows": 96,
+ "detail": "Read 2026-12-19_10_45PM: 165 player rows, 107 kept for Right now.",
+ "report_file": "2026-12-19_10_45PM",
+ "report_time_utc": "2026-12-20T03:45Z",
+ "report_time_et": "2026-12-19 22:45",
+ "rows": 107,
  "teams_not_submitted": [
-  "Hawks",
-  "Spurs",
-  "Pacers",
-  "Clippers"
+  "Hawks"
  ],
  "parser": 2,
  "games": [
