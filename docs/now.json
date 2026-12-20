@@ -1,35 +1,35 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-19_10_45PM: 165 player rows, 107 kept for Right now.",
- "report_file": "2026-12-19_10_45PM",
- "report_time_utc": "2026-12-20T03:45Z",
- "report_time_et": "2026-12-19 22:45",
- "rows": 107,
+ "detail": "Read 2026-12-20_04_45AM: 108 player rows, 72 kept for Right now.",
+ "report_file": "2026-12-20_04_45AM",
+ "report_time_utc": "2026-12-20T09:45Z",
+ "report_time_et": "2026-12-20 04:45",
+ "rows": 72,
  "teams_not_submitted": [
-  "Hawks"
+  "Hawks",
+  "Knicks",
+  "Cavaliers",
+  "76ers",
+  "Hornets",
+  "Kings",
+  "Magic",
+  "Bulls",
+  "Heat",
+  "Blazers",
+  "Nets",
+  "Grizzlies",
+  "Pelicans",
+  "Bucks",
+  "Spurs",
+  "Suns",
+  "Timberwolves",
+  "Pacers",
+  "Lakers",
+  "Nuggets",
+  "Clippers"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-19",
-   "time": "06:00",
-   "matchup": "POR@CHA"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "07:00",
-   "matchup": "ORL@ATL"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "08:00",
-   "matchup": "CHI@DAL"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "09:00",
-   "matchup": "LAL@DEN"
-  },
   {
    "date": "2026-12-20",
    "time": "03:00",
@@ -79,6 +79,56 @@
    "date": "2026-12-20",
    "time": "10:00",
    "matchup": "IND@LAC"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "07:00",
+   "matchup": "NYK@CLE"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "07:00",
+   "matchup": "PHI@CHA"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "07:00",
+   "matchup": "SAC@ORL"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "07:30",
+   "matchup": "CHI@MIA"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "07:30",
+   "matchup": "POR@BKN"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:00",
+   "matchup": "MEM@NOP"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:00",
+   "matchup": "MIL@SAS"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:00",
+   "matchup": "PHX@MIN"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "10:00",
+   "matchup": "IND@LAL"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "10:30",
+   "matchup": "DEN@LAC"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
