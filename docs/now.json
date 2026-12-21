@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-20_08_45PM: 166 player rows, 113 kept for Right now.",
- "report_file": "2026-12-20_08_45PM",
- "report_time_utc": "2026-12-21T01:45Z",
- "report_time_et": "2026-12-20 20:45",
- "rows": 113,
+ "detail": "Read 2026-12-21_03_15AM: 48 player rows, 32 kept for Right now.",
+ "report_file": "2026-12-21_03_15AM",
+ "report_time_utc": "2026-12-21T08:15Z",
+ "report_time_et": "2026-12-21 03:15",
+ "rows": 32,
  "teams_not_submitted": [
   "Cavaliers",
   "Kings",
@@ -16,60 +16,16 @@
   "Spurs",
   "Suns",
   "Pacers",
-  "Clippers"
+  "Clippers",
+  "Raptors",
+  "Wizards",
+  "Pistons",
+  "Thunder",
+  "Mavericks",
+  "Warriors"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-20",
-   "time": "03:00",
-   "matchup": "WAS@BKN"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "03:30",
-   "matchup": "HOU@TOR"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "04:00",
-   "matchup": "PHX@MEM"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "06:00",
-   "matchup": "SAC@MIA"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "06:00",
-   "matchup": "UTA@CLE"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "07:00",
-   "matchup": "OKC@ATL"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "07:00",
-   "matchup": "SAS@NOP"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "08:00",
-   "matchup": "DET@BOS"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "08:00",
-   "matchup": "GSW@MIL"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "10:00",
-   "matchup": "IND@LAC"
-  },
   {
    "date": "2026-12-21",
    "time": "07:00",
@@ -119,6 +75,21 @@
    "date": "2026-12-21",
    "time": "10:30",
    "matchup": "DEN@LAC"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "07:00",
+   "matchup": "TOR@WAS"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "08:00",
+   "matchup": "DET@OKC"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:30",
+   "matchup": "DAL@GSW"
   }
  ],
  "report_file_seen": "2026-12-09_01_00PM"
