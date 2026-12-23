@@ -1,36 +1,20 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-22_08_00PM: 146 player rows, 119 kept for Right now.",
- "report_file": "2026-12-22_08_00PM",
- "report_time_utc": "2026-12-23T01:00Z",
- "report_time_et": "2026-12-22 20:00",
- "rows": 119,
+ "detail": "Read 2026-12-23_02_15AM: 110 player rows, 88 kept for Right now.",
+ "report_file": "2026-12-23_02_15AM",
+ "report_time_utc": "2026-12-23T07:15Z",
+ "report_time_et": "2026-12-23 02:15",
+ "rows": 88,
  "teams_not_submitted": [
   "Wizards",
   "Pistons",
   "Thunder",
   "Raptors",
   "Mavericks",
-  "Kings",
   "Warriors"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-22",
-   "time": "07:00",
-   "matchup": "TOR@WAS"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "08:00",
-   "matchup": "DET@OKC"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:30",
-   "matchup": "DAL@GSW"
-  },
   {
    "date": "2026-12-23",
    "time": "07:00",
