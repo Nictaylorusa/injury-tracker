@@ -1,15 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-23_10_00AM: 110 player rows, 88 kept for Right now.",
- "report_file": "2026-12-23_10_00AM",
- "report_time_utc": "2026-12-23T15:00Z",
- "report_time_et": "2026-12-23 10:00",
- "rows": 88,
+ "detail": "Read 2026-12-23_03_30PM: 137 player rows, 111 kept for Right now.",
+ "report_file": "2026-12-23_03_30PM",
+ "report_time_utc": "2026-12-23T20:30Z",
+ "report_time_et": "2026-12-23 15:30",
+ "rows": 111,
  "teams_not_submitted": [
-  "Wizards",
-  "Pistons",
-  "Thunder",
-  "Raptors",
   "Mavericks",
   "Warriors"
  ],
