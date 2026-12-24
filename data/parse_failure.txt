@@ -1,5 +1,5 @@
-2026-12-24_02_00AM
-Injury | Report: | 12/24/26 | 02:00 | AM
+2026-12-24_09_45AM
+Injury | Report: | 12/24/26 | 09:45 | AM
 Game | Date | Game | Time | Matchup | Team | Player | Name | Current | Status | Reason
 12/25/2026 | 02:30 | (ET) | MIA@BOS | Miami | Heat | NOT | YET | SUBMITTED
 Boston | Celtics | NOT | YET | SUBMITTED
