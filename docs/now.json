@@ -1,6 +1,6 @@
 {
- "status": "ok",
- "detail": "Read 2026-12-23_07_45PM: 155 player rows, 123 kept for Right now.",
+ "status": "parse_failed",
+ "detail": "Read the report 2026-12-24_02_00AM but found only 0 player rows.",
  "report_file": "2026-12-23_07_45PM",
  "report_time_utc": "2026-12-24T00:45Z",
  "report_time_et": "2026-12-23 19:45",
@@ -84,5 +84,5 @@
    "matchup": "GSW@LAC"
   }
  ],
- "report_file_seen": "2026-12-09_01_00PM"
+ "report_file_seen": "2026-12-24_02_00AM"
 }

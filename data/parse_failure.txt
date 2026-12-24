@@ -1,32 +1,14 @@
-2026-12-09_01_00PM
-Injury | Report: | 12/09/26 | 01:00 | PM
+2026-12-24_02_00AM
+Injury | Report: | 12/24/26 | 02:00 | AM
 Game | Date | Game | Time | Matchup | Team | Player | Name | Current | Status | Reason
-12/10/2026 | 07:00 | (ET) | CHI@ORL | Chicago | Bulls | NOT | YET | SUBMITTED
-Orlando | Magic | NOT | YET | SUBMITTED
-DET@PHI | Detroit | Pistons | NOT | YET | SUBMITTED
-Philadelphia | 76ers | NOT | YET | SUBMITTED
-IND@WAS | Indiana | Pacers | NOT | YET | SUBMITTED
-Washington | Wizards | NOT | YET | SUBMITTED
-NYK@CHA | New | York | Knicks | NOT | YET | SUBMITTED
-Charlotte | Hornets | NOT | YET | SUBMITTED
-07:30 | (ET) | CLE@MIA | Cleveland | Cavaliers | NOT | YET | SUBMITTED
-Miami | Heat | NOT | YET | SUBMITTED
-NOP@BKN | New | Orleans | Pelicans | NOT | YET | SUBMITTED
-Brooklyn | Nets | NOT | YET | SUBMITTED
-08:00 | (ET) | POR@DAL | Portland | Trail | Blazers | NOT | YET | SUBMITTED
-Dallas | Mavericks | NOT | YET | SUBMITTED
-TOR@MIL | Toronto | Raptors | NOT | YET | SUBMITTED
-Milwaukee | Bucks | NOT | YET | SUBMITTED
-09:00 | (ET) | OKC@PHX | Oklahoma | City | Thunder | NOT | YET | SUBMITTED
-Page | 1 | of | 2
-Injury | Report: | 12/09/26 | 01:00 | PM
-Phoenix | Suns | NOT | YET | SUBMITTED
-10:00 | (ET) | DEN@GSW | Denver | Nuggets | NOT | YET | SUBMITTED
-Golden | State | Warriors | NOT | YET | SUBMITTED
-MIN@SAC | Minnesota | Timberwolves | NOT | YET | SUBMITTED
-Sacramento | Kings | NOT | YET | SUBMITTED
-UTA@LAL | Utah | Jazz | NOT | YET | SUBMITTED
+12/25/2026 | 02:30 | (ET) | MIA@BOS | Miami | Heat | NOT | YET | SUBMITTED
+Boston | Celtics | NOT | YET | SUBMITTED
+05:00 | (ET) | PHI@LAL | Philadelphia | 76ers | NOT | YET | SUBMITTED
 Los | Angeles | Lakers | NOT | YET | SUBMITTED
-10:30 | (ET) | HOU@LAC | Houston | Rockets | NOT | YET | SUBMITTED
-LA | Clippers | NOT | YET | SUBMITTED
-Page | 2 | of | 2
+08:00 | (ET) | OKC@MIN | Oklahoma | City | Thunder | NOT | YET | SUBMITTED
+Minnesota | Timberwolves | NOT | YET | SUBMITTED
+10:30 | (ET) | DEN@GSW | Denver | Nuggets | NOT | YET | SUBMITTED
+Golden | State | Warriors | NOT | YET | SUBMITTED
+12:00 | (ET) | SAS@NYK | San | Antonio | Spurs | NOT | YET | SUBMITTED
+New | York | Knicks | NOT | YET | SUBMITTED
+Page | 1 | of | 1
