@@ -1,6 +1,6 @@
 {
  "status": "parse_failed",
- "detail": "Read the report 2026-12-24_09_45AM but found only 0 player rows.",
+ "detail": "Read the report 2026-12-24_03_15PM but found only 1 player rows.",
  "report_file": "2026-12-23_07_45PM",
  "report_time_utc": "2026-12-24T00:45Z",
  "report_time_et": "2026-12-23 19:45",
@@ -84,5 +84,5 @@
    "matchup": "GSW@LAC"
   }
  ],
- "report_file_seen": "2026-12-24_09_45AM"
+ "report_file_seen": "2026-12-24_03_15PM"
 }
