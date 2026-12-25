@@ -1,14 +1,27 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-24_07_30PM: 27 player rows, 26 kept for Right now.",
- "report_file": "2026-12-24_07_30PM",
- "report_time_utc": "2026-12-25T00:30Z",
- "report_time_et": "2026-12-24 19:30",
- "rows": 26,
+ "detail": "Read 2026-12-25_02_00AM: 37 player rows, 35 kept for Right now.",
+ "report_file": "2026-12-25_02_00AM",
+ "report_time_utc": "2026-12-25T07:00Z",
+ "report_time_et": "2026-12-25 02:00",
+ "rows": 35,
  "teams_not_submitted": [
-  "76ers",
-  "Lakers",
-  "Nuggets"
+  "Blazers",
+  "Wizards",
+  "Hornets",
+  "Hawks",
+  "Pacers",
+  "Jazz",
+  "Pelicans",
+  "Nets",
+  "Raptors",
+  "Magic",
+  "Pistons",
+  "Bulls",
+  "Suns",
+  "Mavericks",
+  "Grizzlies",
+  "Clippers"
  ],
  "parser": 2,
  "games": [
@@ -36,6 +49,46 @@
    "date": "2026-12-25",
    "time": "12:00",
    "matchup": "SAS@NYK"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "01:00",
+   "matchup": "POR@WAS"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "03:30",
+   "matchup": "CHA@ATL"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "05:00",
+   "matchup": "IND@UTA"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "06:00",
+   "matchup": "NOP@BKN"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "07:00",
+   "matchup": "TOR@ORL"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "08:00",
+   "matchup": "DET@CHI"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "08:00",
+   "matchup": "PHX@DAL"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "10:30",
+   "matchup": "MEM@LAC"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
