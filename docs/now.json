@@ -1,87 +1,41 @@
 {
- "status": "parse_failed",
- "detail": "Read the report 2026-12-24_03_15PM but found only 1 player rows.",
- "report_file": "2026-12-23_07_45PM",
- "report_time_utc": "2026-12-24T00:45Z",
- "report_time_et": "2026-12-23 19:45",
- "rows": 123,
- "teams_not_submitted": [],
+ "status": "ok",
+ "detail": "Read 2026-12-24_07_30PM: 27 player rows, 26 kept for Right now.",
+ "report_file": "2026-12-24_07_30PM",
+ "report_time_utc": "2026-12-25T00:30Z",
+ "report_time_et": "2026-12-24 19:30",
+ "rows": 26,
+ "teams_not_submitted": [
+  "76ers",
+  "Lakers",
+  "Nuggets"
+ ],
  "parser": 2,
  "games": [
   {
-   "date": "2026-12-23",
-   "time": "07:00",
-   "matchup": "CHA@ORL"
+   "date": "2026-12-25",
+   "time": "02:30",
+   "matchup": "MIA@BOS"
   },
   {
-   "date": "2026-12-23",
-   "time": "07:00",
-   "matchup": "CLE@WAS"
+   "date": "2026-12-25",
+   "time": "05:00",
+   "matchup": "PHI@LAL"
   },
   {
-   "date": "2026-12-23",
-   "time": "07:00",
-   "matchup": "DET@ATL"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:30",
-   "matchup": "CHI@MIA"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:30",
-   "matchup": "HOU@PHI"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:30",
-   "matchup": "POR@BOS"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:30",
-   "matchup": "SAS@BKN"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:30",
-   "matchup": "UTA@NYK"
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "time": "08:00",
-   "matchup": "MIN@MIL"
+   "matchup": "OKC@MIN"
   },
   {
-   "date": "2026-12-23",
-   "time": "08:00",
-   "matchup": "OKC@NOP"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:00",
-   "matchup": "TOR@MEM"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "09:00",
-   "matchup": "IND@PHX"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "matchup": "DAL@SAC"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "matchup": "DEN@LAL"
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "time": "10:30",
-   "matchup": "GSW@LAC"
+   "matchup": "DEN@GSW"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "12:00",
+   "matchup": "SAS@NYK"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
