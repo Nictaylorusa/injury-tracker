@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-27_02_00AM: 59 player rows, 48 kept for Right now.",
- "report_file": "2026-12-27_02_00AM",
- "report_time_utc": "2026-12-27T07:00Z",
- "report_time_et": "2026-12-27 02:00",
+ "detail": "Read 2026-12-27_09_30AM: 59 player rows, 48 kept for Right now.",
+ "report_file": "2026-12-27_09_30AM",
+ "report_time_utc": "2026-12-27T14:30Z",
+ "report_time_et": "2026-12-27 09:30",
  "rows": 48,
  "teams_not_submitted": [
   "Nets",
