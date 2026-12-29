@@ -1,26 +1,11 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-28_04_00PM: 55 player rows, 37 kept for Right now.",
- "report_file": "2026-12-28_04_00PM",
- "report_time_utc": "2026-12-28T21:00Z",
- "report_time_et": "2026-12-28 16:00",
- "rows": 37,
- "teams_not_submitted": [
-  "Hawks",
-  "Clippers",
-  "Pacers",
-  "Hornets",
-  "Mavericks",
-  "Thunder",
-  "Spurs",
-  "Grizzlies",
-  "Nets",
-  "Blazers",
-  "76ers",
-  "Kings",
-  "Rockets",
-  "Lakers"
- ],
+ "detail": "Read 2026-12-28_10_30PM: 129 player rows, 94 kept for Right now.",
+ "report_file": "2026-12-28_10_30PM",
+ "report_time_utc": "2026-12-29T03:30Z",
+ "report_time_et": "2026-12-28 22:30",
+ "rows": 94,
+ "teams_not_submitted": [],
  "parser": 2,
  "games": [
   {
