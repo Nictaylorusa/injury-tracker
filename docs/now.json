@@ -1,33 +1,26 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-28_10_30PM: 129 player rows, 94 kept for Right now.",
- "report_file": "2026-12-28_10_30PM",
- "report_time_utc": "2026-12-29T03:30Z",
- "report_time_et": "2026-12-28 22:30",
- "rows": 94,
- "teams_not_submitted": [],
+ "detail": "Read 2026-12-29_06_30AM: 89 player rows, 69 kept for Right now.",
+ "report_file": "2026-12-29_06_30AM",
+ "report_time_utc": "2026-12-29T11:30Z",
+ "report_time_et": "2026-12-29 06:30",
+ "rows": 69,
+ "teams_not_submitted": [
+  "Pelicans",
+  "Pistons",
+  "Wizards",
+  "Raptors",
+  "Celtics",
+  "Bulls",
+  "Knicks",
+  "Jazz",
+  "76ers",
+  "Suns",
+  "Rockets",
+  "Warriors"
+ ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-28",
-   "time": "07:30",
-   "matchup": "NOP@TOR"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:00",
-   "matchup": "CLE@BOS"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:00",
-   "matchup": "GSW@PHX"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "10:30",
-   "matchup": "MIN@DEN"
-  },
   {
    "date": "2026-12-29",
    "time": "07:00",
@@ -72,6 +65,36 @@
    "date": "2026-12-29",
    "time": "10:30",
    "matchup": "HOU@LAL"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "07:00",
+   "matchup": "NOP@DET"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "07:30",
+   "matchup": "WAS@TOR"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:00",
+   "matchup": "BOS@CHI"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:00",
+   "matchup": "NYK@UTA"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:00",
+   "matchup": "PHI@PHX"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:00",
+   "matchup": "HOU@GSW"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
