@@ -1,62 +1,35 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-29_07_30PM: 141 player rows, 99 kept for Right now.",
- "report_file": "2026-12-29_07_30PM",
- "report_time_utc": "2026-12-30T00:30Z",
- "report_time_et": "2026-12-29 19:30",
- "rows": 99,
+ "detail": "Read 2026-12-30_02_15AM: 42 player rows, 30 kept for Right now.",
+ "report_file": "2026-12-30_02_15AM",
+ "report_time_utc": "2026-12-30T07:15Z",
+ "report_time_et": "2026-12-30 02:15",
+ "rows": 30,
  "teams_not_submitted": [
   "Bulls",
   "76ers",
-  "Rockets"
+  "Rockets",
+  "Spurs",
+  "Hornets",
+  "Clippers",
+  "Cavaliers",
+  "Bucks",
+  "Hawks",
+  "Magic",
+  "Pacers",
+  "Nuggets",
+  "Timberwolves",
+  "Nets",
+  "Kings",
+  "Lakers",
+  "Pelicans",
+  "Heat",
+  "Thunder",
+  "Knicks",
+  "Suns"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-29",
-   "time": "07:00",
-   "matchup": "CHI@ATL"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "07:00",
-   "matchup": "LAC@IND"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "07:00",
-   "matchup": "ORL@CHA"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:00",
-   "matchup": "MIA@DAL"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:00",
-   "matchup": "MIL@OKC"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:00",
-   "matchup": "SAS@MEM"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:00",
-   "matchup": "BKN@POR"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:00",
-   "matchup": "PHI@SAC"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:30",
-   "matchup": "HOU@LAL"
-  },
   {
    "date": "2026-12-30",
    "time": "07:00",
@@ -86,6 +59,51 @@
    "date": "2026-12-30",
    "time": "10:00",
    "matchup": "HOU@GSW"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "01:00",
+   "matchup": "SAS@CHA"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "03:00",
+   "matchup": "LAC@CLE"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "03:00",
+   "matchup": "MIL@ATL"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "03:00",
+   "matchup": "ORL@IND"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "04:00",
+   "matchup": "DEN@MIN"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "06:00",
+   "matchup": "BKN@SAC"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "08:00",
+   "matchup": "LAL@NOP"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "08:00",
+   "matchup": "MIA@OKC"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "09:00",
+   "matchup": "NYK@PHX"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
