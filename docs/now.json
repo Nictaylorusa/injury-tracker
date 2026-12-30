@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-30_02_15AM: 42 player rows, 30 kept for Right now.",
- "report_file": "2026-12-30_02_15AM",
- "report_time_utc": "2026-12-30T07:15Z",
- "report_time_et": "2026-12-30 02:15",
+ "detail": "Read 2026-12-30_10_15AM: 42 player rows, 30 kept for Right now.",
+ "report_file": "2026-12-30_10_15AM",
+ "report_time_utc": "2026-12-30T15:15Z",
+ "report_time_et": "2026-12-30 10:15",
  "rows": 30,
  "teams_not_submitted": [
   "Bulls",
