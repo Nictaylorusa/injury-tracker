@@ -1,47 +1,29 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-30_08_45PM: 134 player rows, 96 kept for Right now.",
- "report_file": "2026-12-30_08_45PM",
- "report_time_utc": "2026-12-31T01:45Z",
- "report_time_et": "2026-12-30 20:45",
- "rows": 96,
+ "detail": "Read 2026-12-31_04_00AM: 72 player rows, 55 kept for Right now.",
+ "report_file": "2026-12-31_04_00AM",
+ "report_time_utc": "2026-12-31T09:00Z",
+ "report_time_et": "2026-12-31 04:00",
+ "rows": 55,
  "teams_not_submitted": [
   "Pelicans",
   "Knicks",
-  "Suns"
+  "Suns",
+  "Spurs",
+  "Wizards",
+  "Clippers",
+  "Raptors",
+  "Magic",
+  "Pistons",
+  "76ers",
+  "Bucks",
+  "Mavericks",
+  "Rockets",
+  "Celtics",
+  "Jazz"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-30",
-   "time": "07:00",
-   "matchup": "NOP@DET"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:30",
-   "matchup": "WAS@TOR"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "08:00",
-   "matchup": "BOS@CHI"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "09:00",
-   "matchup": "NYK@UTA"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "09:00",
-   "matchup": "PHI@PHX"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "10:00",
-   "matchup": "HOU@GSW"
-  },
   {
    "date": "2026-12-31",
    "time": "01:00",
@@ -86,6 +68,36 @@
    "date": "2026-12-31",
    "time": "09:00",
    "matchup": "NYK@PHX"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "05:00",
+   "matchup": "SAS@WAS"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "07:30",
+   "matchup": "LAC@TOR"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "07:30",
+   "matchup": "ORL@DET"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:00",
+   "matchup": "PHI@MIL"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:30",
+   "matchup": "DAL@HOU"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "09:30",
+   "matchup": "BOS@UTA"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
