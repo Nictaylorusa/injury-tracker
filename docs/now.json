@@ -1,18 +1,15 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-31_05_45PM: 121 player rows, 93 kept for Right now.",
- "report_file": "2026-12-31_05_45PM",
- "report_time_utc": "2026-12-31T22:45Z",
- "report_time_et": "2026-12-31 17:45",
- "rows": 93,
+ "detail": "Read 2026-12-31_10_30PM: 136 player rows, 103 kept for Right now.",
+ "report_file": "2026-12-31_10_30PM",
+ "report_time_utc": "2027-01-01T03:30Z",
+ "report_time_et": "2026-12-31 22:30",
+ "rows": 103,
  "teams_not_submitted": [
   "Spurs",
   "Clippers",
   "Magic",
-  "76ers",
-  "Bucks",
-  "Celtics",
-  "Jazz"
+  "Bucks"
  ],
  "parser": 2,
  "games": [
