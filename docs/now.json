@@ -1,63 +1,38 @@
 {
  "status": "ok",
- "detail": "Read 2026-12-31_10_30PM: 136 player rows, 103 kept for Right now.",
- "report_file": "2026-12-31_10_30PM",
- "report_time_utc": "2027-01-01T03:30Z",
- "report_time_et": "2026-12-31 22:30",
- "rows": 103,
+ "detail": "Read 2027-01-01_06_45AM: 41 player rows, 32 kept for Right now.",
+ "report_file": "2027-01-01_06_45AM",
+ "report_time_utc": "2027-01-01T11:45Z",
+ "report_time_et": "2027-01-01 06:45",
+ "rows": 32,
  "teams_not_submitted": [
   "Spurs",
   "Clippers",
   "Magic",
-  "Bucks"
+  "Bucks",
+  "Cavaliers",
+  "Hornets",
+  "Knicks",
+  "Nuggets",
+  "Heat",
+  "Pelicans",
+  "Timberwolves",
+  "Pacers",
+  "Mavericks",
+  "Hawks",
+  "Lakers",
+  "Bulls",
+  "Jazz",
+  "Thunder",
+  "Nets",
+  "Warriors",
+  "Kings",
+  "Suns",
+  "Celtics",
+  "Blazers"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2026-12-31",
-   "time": "01:00",
-   "matchup": "SAS@CHA"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "03:00",
-   "matchup": "LAC@CLE"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "03:00",
-   "matchup": "MIL@ATL"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "03:00",
-   "matchup": "ORL@IND"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "04:00",
-   "matchup": "DEN@MIN"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "06:00",
-   "matchup": "BKN@SAC"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "08:00",
-   "matchup": "LAL@NOP"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "08:00",
-   "matchup": "MIA@OKC"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "09:00",
-   "matchup": "NYK@PHX"
-  },
   {
    "date": "2027-01-01",
    "time": "05:00",
@@ -87,6 +62,56 @@
    "date": "2027-01-01",
    "time": "09:30",
    "matchup": "BOS@UTA"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "01:00",
+   "matchup": "CLE@CHA"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "05:00",
+   "matchup": "NYK@DEN"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "07:00",
+   "matchup": "MIA@NOP"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "07:00",
+   "matchup": "MIN@IND"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "07:30",
+   "matchup": "DAL@ATL"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "08:00",
+   "matchup": "LAL@CHI"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "08:00",
+   "matchup": "UTA@OKC"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "08:30",
+   "matchup": "BKN@GSW"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "09:00",
+   "matchup": "SAC@PHX"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "10:00",
+   "matchup": "BOS@POR"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
