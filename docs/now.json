@@ -1,49 +1,33 @@
 {
  "status": "ok",
- "detail": "Read 2027-01-01_07_45PM: 140 player rows, 102 kept for Right now.",
- "report_file": "2027-01-01_07_45PM",
- "report_time_utc": "2027-01-02T00:45Z",
- "report_time_et": "2027-01-01 19:45",
- "rows": 102,
+ "detail": "Read 2027-01-02_02_30AM: 86 player rows, 60 kept for Right now.",
+ "report_file": "2027-01-02_02_30AM",
+ "report_time_utc": "2027-01-02T07:30Z",
+ "report_time_et": "2027-01-02 02:30",
+ "rows": 60,
  "teams_not_submitted": [
   "Mavericks",
   "Jazz",
-  "Warriors",
   "Celtics",
-  "Blazers"
+  "Pistons",
+  "Nuggets",
+  "Hornets",
+  "Bucks",
+  "Grizzlies",
+  "Magic",
+  "Cavaliers",
+  "Rockets",
+  "Clippers",
+  "Wizards",
+  "Lakers",
+  "Raptors",
+  "Spurs",
+  "Timberwolves",
+  "Kings",
+  "Thunder"
  ],
  "parser": 2,
  "games": [
-  {
-   "date": "2027-01-01",
-   "time": "05:00",
-   "matchup": "SAS@WAS"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "07:30",
-   "matchup": "LAC@TOR"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "07:30",
-   "matchup": "ORL@DET"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "08:00",
-   "matchup": "PHI@MIL"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "08:30",
-   "matchup": "DAL@HOU"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "09:30",
-   "matchup": "BOS@UTA"
-  },
   {
    "date": "2027-01-02",
    "time": "01:00",
@@ -93,6 +77,46 @@
    "date": "2027-01-02",
    "time": "10:00",
    "matchup": "BOS@POR"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "05:00",
+   "matchup": "DET@DEN"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "05:30",
+   "matchup": "CHA@MIL"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "06:00",
+   "matchup": "MEM@ORL"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "07:00",
+   "matchup": "CLE@HOU"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "07:00",
+   "matchup": "LAC@WAS"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "07:00",
+   "matchup": "LAL@TOR"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "07:00",
+   "matchup": "SAS@MIN"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "08:00",
+   "matchup": "SAC@OKC"
   }
  ],
  "report_file_seen": "2026-12-24_03_15PM"
